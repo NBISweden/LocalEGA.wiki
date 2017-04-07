@@ -1,0 +1,10 @@
+# Sprint 5 Goals
+
+* Vault: file naming and the database update (requires stable database schemas)
+* back and forth to CentralEGA for "global" naming
+* demonstrate a submission all the way
+* finish the re-encryption pipeline
+* Lock inbox instead of moving to staging area
+* deploy a real demo with fake data all the way
+* Start setting up deployment strategy
+
