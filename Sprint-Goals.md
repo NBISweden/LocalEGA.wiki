@@ -7,6 +7,7 @@
   * Lock inbox instead of moving to staging area
   * deploy a real demo with fake data all the way
 * Start setting up deployment strategy
+* First iteration of database schema
 * (Fix KNOX)
 
 # Sprint 5 Goals
