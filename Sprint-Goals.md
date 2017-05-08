@@ -1,3 +1,10 @@
+# Sprint 7 Goals
+
+* Deployment
+* AAI auth for every part
+* Error handling strategy
+
+
 # Sprint 6 Goals
 
 * File Namning
