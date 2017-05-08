@@ -1,6 +1,6 @@
 # Sprint 7 Goals
 
-* Deployment
+* Deployment in VMs
 * AAI auth for every part
 * Error handling strategy
 
