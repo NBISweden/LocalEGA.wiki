@@ -1,3 +1,11 @@
+# Sprint 8 Goals
+
+* Error handling
+* Start hooking up AAI
+    * submission account creation
+    * ingestion trigger
+    * ingestion confirmation dialogue
+
 # Sprint 7 Goals
 
 * Deployment in VMs
