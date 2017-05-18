@@ -6,6 +6,8 @@
     * ingestion trigger
     * ingestion confirmation dialogue
 
+Sprint review **12 June, 14:00**
+
 # Sprint 7 Goals
 
 * Deployment in VMs
