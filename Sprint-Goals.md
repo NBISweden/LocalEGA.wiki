@@ -1,3 +1,8 @@
+# Sprint 9 Goals
+* Deployment
+  * Ansible 
+  * fixing bugs 
+
 # Sprint 8 Goals
 
 * Error handling
