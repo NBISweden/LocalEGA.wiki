@@ -2,6 +2,7 @@
 * Deployment
   * Ansible 
   * fixing bugs 
+  * SFTP user creation with MQ
 
 # Sprint 8 Goals
 
