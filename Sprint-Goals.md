@@ -4,6 +4,8 @@
   * fixing bugs 
   * SFTP user creation with MQ
 
+Sprint review **21 June, 9:00**
+
 # Sprint 8 Goals
 
 * Error handling
