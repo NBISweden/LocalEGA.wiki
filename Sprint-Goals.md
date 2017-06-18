@@ -1,6 +1,6 @@
 # Sprint 9 Goals
 * Deployment
-  * Ansible 
+  * Ansible? docker-compose?...others? 
   * fixing bugs 
   * SFTP user creation with MQ
 
