@@ -1,9 +1,9 @@
 # Sprint 10 Goals
-* Deployment
-  * Provisioning: Ansible 
-  * Deployment: docker-compose
-  * Documentation
-  * SFTP user creation with MQ
+
+* Provisioning: Ansible 
+* Deployment: docker-compose
+* Documentation
+* SFTP user creation with MQ
 
 Sprint review **14 July, 9:00**
 
