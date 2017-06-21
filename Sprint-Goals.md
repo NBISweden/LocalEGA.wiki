@@ -1,4 +1,4 @@
-# Sprint 9 Goals
+# Sprint 10 Goals
 * Deployment
   * Provisioning: Ansible 
   * Deployment: docker-compose
