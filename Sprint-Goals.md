@@ -7,6 +7,7 @@
   * Installation procedures
   * General architecture
 * Continue set up tests in OpenShift
+* Start sketching hardware requirements
 
 Sprint review **24 August, 9:00**
 
