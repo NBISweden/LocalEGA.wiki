@@ -1,6 +1,7 @@
 # Sprint 11 Goals
 
 * Deploy on SSC with Terraform
+* Test ingestion on "big data"
 * Document
   * Code (prio 1)
   * Installation procedures
