@@ -1,7 +1,18 @@
+# Sprint 11 Goals
+
+* Deploy on SSC with Terraform
+* Document
+  * Code (prio 1)
+  * Installation procedures
+  * General architecture
+* Continue set up tests in OpenShift
+
+Sprint review **24 August, 9:00**
+
 # Sprint 10 Goals
 
 * Provisioning: docker-compose 
-* Deployment: Ansible
+* -Deployment: Ansible-
 * Documentation
 * SFTP user creation with MQ
 
