@@ -1,3 +1,20 @@
+# Sprint 12 Goals
+
+* Clean up provisioning with Terraform (on SSC)
+* user management
+  * proper C code review
+  * Expiry date support
+  * Investigate if ssh keys can be stored in database
+* Document
+  * Code (prio 1)
+  * Installation procedures
+  * General architecture
+* Continue set up tests in OpenShift (docker)
+* Test ingestion on "big data"
+* Start sketching hardware requirements
+
+Sprint review **7 September, 9:00**
+
 # Sprint 11 Goals
 
 * Deploy on SSC with Terraform
