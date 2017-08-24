@@ -1,7 +1,7 @@
 # Sprint 12 Goals
 
 * Clean up provisioning with Terraform (on SSC)
-* user management
+* User management
   * proper C code review
   * Expiry date support
   * Investigate if ssh keys can be stored in database
