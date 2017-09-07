@@ -4,16 +4,15 @@
 * User management
   * proper C code review
   * Expiry date support
-  * Automatic home dir creation
-* Document
-  * Code (prio 1)
-  * Installation procedures
-  * General architecture
+  * Automatic home directory creation
 * Continue set up tests in OpenShift (docker)
 * Test ingestion on "big data"
 * Start sketching hardware requirements
+* Document
+  * Installation procedures
 
 Sprint review **21 September, 9:00**
+
 
 # Sprint 12 Goals
 
