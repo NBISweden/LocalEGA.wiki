@@ -2,7 +2,7 @@
 
 * Clean up provisioning with Terraform (on SSC)
 * User management
-  * proper C code review
+  * Proper C code review
   * Expiry date support
   * Automatic home directory creation
 * Continue set up tests in OpenShift (docker)
