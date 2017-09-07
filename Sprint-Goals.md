@@ -1,5 +1,20 @@
 # Sprint 13 Goals
 
+* Clean up provisioning with Terraform (on SSC)
+* User management
+  * proper C code review
+  * Expiry date support
+  * Automatic home dir creation
+* Document
+  * Code (prio 1)
+  * Installation procedures
+  * General architecture
+* Continue set up tests in OpenShift (docker)
+* Test ingestion on "big data"
+* Start sketching hardware requirements
+
+Sprint review **21 September, 9:00**
+
 # Sprint 12 Goals
 
 * Clean up provisioning with Terraform (on SSC)
