@@ -1,8 +1,8 @@
 # Sprint 14 Goals
 
 
-Sprint review **5 October, 9:00**
 
+Sprint review **5 October, 9:00**
 
 # Sprint 13 Goals
 
