@@ -5,6 +5,8 @@ October 5 at 09:00
 * Review of documentation of docker compose. 
 * Continue set up tests in OpenShift (docker)
 * Start sketching hardware requirements - Jonas
+* Document
+    Installation procedures
 
 
 Sprint review **5 October, 9:00**
