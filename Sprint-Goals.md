@@ -1,5 +1,10 @@
 # Sprint 14 Goals
 
+October 5 at 09:00
+* EGA auth - Fred
+* Review of documentation of docker compose. 
+* Continue set up tests in OpenShift (docker)
+* Start sketching hardware requirements - Jonas
 
 
 Sprint review **5 October, 9:00**
