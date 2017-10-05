@@ -7,7 +7,8 @@ October 19 at 09:00
 * Jonas show a budget of hardware
 * Juha find out decision information about Openshift
 * Dymtro find out decision information about Jenkins 
-   * Decide on what CI yo use. 
+   * Decide on what CI to use. 
+* Convert "The Oscar List" into doable tasks. 
 
 
 
