@@ -1,5 +1,3 @@
-# Proposed tests for the Local EGA
-
 ## User creation
 1. Direct user creation in psql
 2. User creation using API (if it exists)
