@@ -1,6 +1,7 @@
 ## User creation
-1. Direct user creation in psql
-2. User creation using API (if it exists)
+1. Create faked cega user
+2. Create local user (if the function exists)
+3. User creation using API (if the function exists)
 ## User authentication
 1. SFTP login with password
 2. SFTP login with ssh-key
