@@ -1,3 +1,12 @@
+# Sprint 16 Goals
+November 2 09:00
+* Juha find out decision information about Openshift
+* Dymtro find out decision information about Jenkins 
+* Figure out if we can use SUNET for the production system in Sweden. 
+* Error/monitor messaging from ingestion process. 
+* Write contribution guidelines 
+* Fix KNOX testing environment. 
+
 # Sprint 15 Goals
 
 October 19 at 09:00
