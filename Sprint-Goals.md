@@ -3,7 +3,7 @@
 October 19 at 09:00
 
 * Nanjiang create list of lots of tests 
-  * and show a moderated demo
+  * and show a limited demo
 * Jonas show a budget of hardware
 * Juha find out decision information about Openshift
 * Dymtro find out decision information about Jenkins 
