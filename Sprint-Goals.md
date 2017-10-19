@@ -7,6 +7,10 @@ November 2 09:00
 * Write contribution guidelines 
 * Fix KNOX testing environment. 
 
+**E10:3309**  
+_Web browser_: https://vconf.kth.se/. Set **SciLifeLab** as conference room. Pincode: **8800**;  
+_SIP/H323_: connect to **SciLifeLab@vconf.kth.se** 
+
 # Sprint 15 Goals
 
 October 19 at 09:00
