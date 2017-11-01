@@ -1,4 +1,4 @@
-File Upload
+User Authentication
 ===========
 
 * (U.1) User does not exist
@@ -8,7 +8,7 @@ File Upload
 * (U.5) Database connection fails, so user information is not available
 * (U.6) User tries to login via something else than ssh/sftp
 
-File Ingestion
+File Uploading and Ingestion
 ==============
 
 * (I.1) User applies the wrong encryption protocol (ie not OpenPGP)
