@@ -6,6 +6,9 @@ November 16 09:00
 * Data OUT (HACKATON)
 * Merge Juhas branch into NBISweden
 
+**E10:3309**  
+_Web browser_: https://vconf.kth.se/. Set **SciLifeLab** as conference room. Pincode: **8800**;  
+_SIP/H323_: connect to **SciLifeLab@vconf.kth.se** 
 
 # Sprint 16 Goals
 November 2 09:00
