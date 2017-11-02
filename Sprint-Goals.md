@@ -4,6 +4,7 @@ November 16 09:00
 * Preparing information about communication between CEGA&LEGA
 * Testing authentication 
 * Data OUT (HACKATON)
+* Merge Juhas branch into NBISweden
 
 
 # Sprint 16 Goals
