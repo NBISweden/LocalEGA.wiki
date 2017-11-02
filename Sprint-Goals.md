@@ -1,3 +1,11 @@
+# Sprint 17 Goals
+November 16 09:00
+* Running the terraform branch up to date
+* Preparing information about communication between CEGA&LEGA
+* Testing authentication 
+* Data OUT (HACKATON)
+
+
 # Sprint 16 Goals
 November 2 09:00
 * Juha find out decision information about Openshift
@@ -120,7 +128,7 @@ Sprint review **12 June, 14:00**
 
 # Sprint 6 Goals
 
-* File Namning
+* File Naming
   * Vault: file naming and the database update (requires stable database schemas)
   * back and forth to CentralEGA for "global" naming
 * demonstrate a submission all the way
