@@ -2,9 +2,8 @@ User Authentication
 ===========
 
 * (U.1) User does not exist
-* (U.2) User does not have rights to access this LocalEGA instance, because he's a user of another LocalEGA instance
-* (U.3) User does not have rights to access this LocalEGA instance, because his account has expired
-  > (technically the same as U.2 at the moment)
+* (U.2) User does not have rights to access this LocalEGA instance because he's a user of another LocalEGA instance
+* (U.3) User account has expired
 * (U.4) User authentication failed: password or ssh-key
 * (U.5) User authentication succeeds but user inbox not created: ssh/sftp access denied
 * (U.6) Database connection fails, so user information is not available
