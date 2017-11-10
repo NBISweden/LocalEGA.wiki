@@ -7,7 +7,6 @@ User Authentication
 * (U.4) User authentication failed: password or ssh-key
 * (U.5) User authentication succeeds but user inbox not created: ssh/sftp access denied
 * (U.6) Database connection fails, so user information is not available
-* (U.7) User tries to login via something else than ssh/sftp
 
 File Uploading and Ingestion
 ==============
