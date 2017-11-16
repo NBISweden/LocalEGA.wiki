@@ -1,3 +1,13 @@
+# Sprint 18 Goals
+November 30 09:00
+* Running the terraform branch up to date
+* Merge Juhas branch into NBISweden
+  * Remove blockers for Openshift issue #182 and #183
+*  Investigate how to integrate EGA DATA API
+* Settle the information about Error handling 
+* General Documentation
+* Testing file ingestions F.1 - F.5 
+
 # Sprint 17 Goals
 November 16 09:00
 * Running the terraform branch up to date
