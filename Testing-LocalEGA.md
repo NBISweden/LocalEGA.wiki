@@ -1,12 +1,14 @@
 User Authentication
 ===========
 
+* (U.0) User population from Central EGA to LocalEGA
 * (U.1) User does not exist
 * (U.2) User does not have rights to access this LocalEGA instance because he's a user of another LocalEGA instance
 * (U.3) User account has expired
 * (U.4) User authentication failed: password or ssh-key
 * (U.5) User authentication succeeds but user inbox not created: ssh/sftp access denied
 * (U.6) Database connection fails, so user information is not available
+* (U.7) Successful authentication
 
 File Uploading and Ingestion
 ==============
