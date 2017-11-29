@@ -13,6 +13,7 @@ User Authentication
 File Uploading and Ingestion
 ==============
 
+* (F.0) User uploads the file successfully
 * (F.1) User applies the wrong encryption protocol (ie not OpenPGP)
 * (F.2) User uses the wrong GPG key or sends it to the wrong LocalEGA
 * (F.3) Ingestion starts but inbox not created
