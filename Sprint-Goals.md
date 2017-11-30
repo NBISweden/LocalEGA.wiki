@@ -8,6 +8,9 @@ November 30 09:00
 * General Documentation
 * Testing file ingestions F.1 - F.5 
 
+**E10:3309**
+https://sunet.zoom.us/j/214422954
+
 # Sprint 17 Goals
 November 16 09:00
 * Running the terraform branch up to date
