@@ -1,8 +1,9 @@
 # Sprint 19 Goals
 Dec 14 09:00
 * Demonstrate Deployment on OpenStack with Terraform 
-* Implement deployment in Openshift 
-* Implement "DATA OUT"
+* Adding business logic monitoring tool
+* Implement deployment in Openshift
+* Research "DATA OUT"
   * Integrate EGA DATA API in "DATA OUT"
 * Make tests configurable 
 * Rework the test list
