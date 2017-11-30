@@ -1,9 +1,18 @@
+# Sprint 19 Goals
+Dec 14 09:00
+* Demonstrate Deployment on OpenStack with Terraform 
+* Implement deployment in Openshift 
+* Implement "DATA OUT"
+  * Integrate EGA DATA API in "DATA OUT"
+* Make tests configurable 
+* Rework the test list
+
 # Sprint 18 Goals
 November 30 09:00
 * Running the terraform branch up to date
 * Merge Juhas branch into NBISweden
   * Remove blockers for Openshift issue #182 and #183
-*  Investigate how to integrate EGA DATA API
+* Investigate how to integrate EGA DATA API
 * Settle the information about Error handling 
 * General Documentation
 * Testing file ingestions F.1 - F.5 
