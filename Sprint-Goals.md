@@ -1,3 +1,13 @@
+# Sprint 20 Goals
+Jan 11 09:00
+
+* Implement deployment in Openshift
+* Research "DATA OUT"
+  * Integrate EGA DATA API in "DATA OUT"
+* Adding business logic monitoring tool
+* Rework the test list
+
+
 # Sprint 19 Goals
 Dec 14 09:00
 * Demonstrate Deployment on OpenStack with Terraform 
