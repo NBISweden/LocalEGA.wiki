@@ -4,3 +4,4 @@
 * How we work: The [Zenhub agile](https://www.zenhub.com/book/github-project-management) way ( see also [#3]( https://github.com/NBISweden/LocalEGA/issues/3) ) 
 * [Roadmap](https://docs.google.com/document/d/1u2MdFcSf_MDbBcz-q4biUyf5B6_FWrAH2nG5fPkokjs/edit#heading=h.78rsqka7j1h)
 * [Tryggve2 Local EGA Folder](https://drive.google.com/drive/u/0/folders/0B9tCS2R8WVYFVXR0N0dzQnJMZHM)
+* [Sprint review presentations](https://drive.google.com/drive/u/0/folders/1AmmxR8QflO5yUBGIUY3Pd89XpxitNUhL)
