@@ -7,3 +7,7 @@
 * [Local EGA Development Analysis document](https://docs.google.com/document/d/1nTWaEdADEQqqfi4JyLhK-SRFsf_iXiNCiR4k6znsshQ/edit#)
 * [Central EGA microservices documentation](https://docs.google.com/document/d/126-ODE5ribDe72xSZ7lwq9zNP5iRmlb2Xj8eujxOUAQ/edit) - CRG
 * [Submission documentation](Submission-documentation) - EBI
+
+## Tryggve2 Sensitive Data Archiving
+* [Tryggve2 Local EGA Folder](https://drive.google.com/drive/u/0/folders/0B9tCS2R8WVYFVXR0N0dzQnJMZHM)
+* [Sprint review presentations](https://drive.google.com/drive/u/0/folders/1AmmxR8QflO5yUBGIUY3Pd89XpxitNUhL)
