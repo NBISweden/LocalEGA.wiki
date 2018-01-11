@@ -1,7 +1,11 @@
 # Sprint 21 Goals
 Jan 25 09:00
+
 * Implement "DATA OUT"
-* 
+  * Demonstrate reading archived files in vault using EGA DATA API
+* Documentation/Roadmap
+* Progress CEGA interface side
+* Define tests to implement for DATA OUT
 
 # Sprint 20 Goals
 Jan 11 09:00
