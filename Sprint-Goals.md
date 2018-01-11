@@ -1,3 +1,8 @@
+# Sprint 21 Goals
+Jan 25 09:00
+* Implement "DATA OUT"
+* 
+
 # Sprint 20 Goals
 Jan 11 09:00
 
