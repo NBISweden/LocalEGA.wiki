@@ -178,8 +178,8 @@ TODO
 Robustness
 ==============
 
-* (R.0) Everything works after a system reboot (manually or power outage)
-* (R.1) Some components are restarted (especially the database, but also the ingestion workers or the vault)
+* (R.0) Everything works after a system reboot (manual or accidental power outage).
+* (R.1) Some components are restarted (especially the database, but also the ingestion workers or the vault).
 * (R.2) Stress tests:
-  - (R.2a) ingesting a big file
-  - (R.2b) ingesting many files
+  - (R.2a) ingesting a big file.
+  - (R.2b) ingesting many files.
