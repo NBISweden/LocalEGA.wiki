@@ -1,39 +1,179 @@
 User Authentication
 ==============
 
-* (U.0) User population from Central EGA to LocalEGA
-* (U.1) User does not exist
-* (U.2) User does not have rights to access this LocalEGA instance because he's a user of another LocalEGA instance
-* (U.3) User account has expired -> forward an error message to a user
-* (U.4) User authentication failed: password or SSH-key -> forward an error message to a user
-* (U.5) User authentication succeeds but user inbox not created: SSH/SFTP access denied -> forward an error message to LocalEGA administrator
-* (U.6) Database connection fails, so user information is not available -> forward an error message to LocalEGA administrator
-* (U.7) Successful authentication
+```gherkin
+Feature: Authentication
+  As a user I want to be able to authenticate against LocalEGA inbox
 
-File Uploading and Ingestion
+  Background:
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+
+  Scenario: A.0 User exists in Central EGA and uses correct private key for authentication for the correct instance
+    Given I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    When I connect to the LocalEGA inbox via SFTP using private key
+    Then I'm logged in successfully
+
+  Scenario: A.1 User doesn't exist in Central EGA, but tries to authenticate against LocalEGA inbox
+    Given I want to work with instance "swe1"
+    And I have correct private key
+    When I connect to the LocalEGA inbox via SFTP using private key
+    Then authentication fails
+
+  Scenario: A.2 User exists in Central EGA and uses correct private key for authentication, but the wrong instance
+    Given I have an account at Central EGA
+    And I want to work with instance "fin1"
+    And I have correct private key
+    When I connect to the LocalEGA inbox via SFTP using private key
+    Then authentication fails
+
+  Scenario: A.3 User exists in Central EGA, but uses incorrect private key for authentication
+    Given I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have incorrect private key
+    When I connect to the LocalEGA inbox via SFTP using private key
+    Then authentication fails
+
+   Scenario: A.4 User exists in Central EGA and tries to connect to LocalEGA, but the inbox was not created for him
+     Given I have an account at Central EGA
+     And I want to work with instance "swe1"
+     And I have correct private key
+     And I connect to the LocalEGA inbox via SFTP using private key
+     And I disconnect from the LocalEGA inbox
+     And I am disconnected from the LocalEGA inbox
+     And inbox is deleted for my user
+     When I connect to the LocalEGA inbox via SFTP using private key
+     Then authentication fails
+```
+
+File Uploading
 ==============
 
-* (F.0) User uploads the file successfully
-* (F.1) User applies the wrong encryption protocol (ie not OpenPGP) -> forward an error message to a user
-* (F.2) User uses the wrong GPG key or sends it to the wrong LocalEGA -> forward an error message to a user
-* (F.3) Ingestion starts but inbox not created -> forward an error message to LocalEGA administrator
-* (F.4) Ingestion starts but file not found in inbox -> forward an error message to LocalEGA administrator
-* (F.5) File found but its checksum doesn't match with the supplied one -> forward an error message to LocalEGA administrator
-* (F.6) File found but its checksum doesn't match with the companion file -> forward an error message to LocalEGA administrator
-* (F.7) File found, no checksum supplied and no companion file -> forward an error message to a user
-* (F.8) File found, its checksum is correct but the GPG decryption fails -> forward an error message to LocalEGA administrator
+```gherkin
+Feature: Uploading
+  As a user I want to be able to upload files to the LocalEGA inbox
+
+  Scenario: U.0 Upload files to the LocalEGA inbox
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+    And I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    And I connect to the LocalEGA inbox via SFTP using private key
+    And I have a file encrypted with OpenPGP using a "swe1" key
+    When I upload encrypted file to the LocalEGA inbox via SFTP
+    Then the file is uploaded successfully
+```
+
+Data-In (Ingestion)
+==============
+
+```gherkin
+Feature: Ingestion
+  As a user I want to be able to ingest files from the LocalEGA inbox
+
+  Scenario: I.0 User ingests file encrypted with OpenPGP using a correct key
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+    And I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    And I connect to the LocalEGA inbox via SFTP using private key
+    And I have a file encrypted with OpenPGP using a "swe1" key
+    And I upload encrypted file to the LocalEGA inbox via SFTP
+    And I have CEGA MQ username and password
+    When I ingest file from the LocalEGA inbox using correct encrypted checksum
+    Then the file is ingested successfully
+
+  Scenario: I.1 User ingests file encrypted not with OpenPGP
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+    And I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    And I connect to the LocalEGA inbox via SFTP using private key
+    And I have a file encrypted not with OpenPGP
+    And I upload encrypted file to the LocalEGA inbox via SFTP
+    And I have CEGA MQ username and password
+    When I ingest file from the LocalEGA inbox using correct encrypted checksum
+    Then ingestion failed
+
+  Scenario: I.2 User ingests file encrypted with OpenPGP using a wrong key
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+    And I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    And I connect to the LocalEGA inbox via SFTP using private key
+    And I have a file encrypted with OpenPGP using a "fin1" key
+    And I upload encrypted file to the LocalEGA inbox via SFTP
+    And I have CEGA MQ username and password
+    When I ingest file from the LocalEGA inbox using correct encrypted checksum
+    Then ingestion failed
+
+   Scenario: I.3 User ingests file encrypted with OpenPGP, but inbox is not created
+     Given I am a user of LocalEGA instances:
+       | swe1 |
+     And I have an account at Central EGA
+     And I want to work with instance "swe1"
+     And I have correct private key
+     And I connect to the LocalEGA inbox via SFTP using private key
+     And I have a file encrypted with OpenPGP using a "swe1" key
+     And I upload encrypted file to the LocalEGA inbox via SFTP
+     And I have CEGA MQ username and password
+     And inbox is deleted for my user
+     When I ingest file from the LocalEGA inbox using correct encrypted checksum
+     Then ingestion failed
+
+  Scenario: I.4 User ingests file encrypted with OpenPGP, but file was not found in the inbox
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+    And I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    And I connect to the LocalEGA inbox via SFTP using private key
+    And I have a file encrypted with OpenPGP using a "swe1" key
+    And I upload encrypted file to the LocalEGA inbox via SFTP
+    And I have CEGA MQ username and password
+    And file is removed from the inbox
+    When I ingest file from the LocalEGA inbox using correct encrypted checksum
+    Then ingestion failed
+
+  Scenario: I.5 User ingests file encrypted with OpenPGP using a correct key, but its checksum doesn't match with the supplied one
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+    And I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    And I connect to the LocalEGA inbox via SFTP using private key
+    And I have a file encrypted with OpenPGP using a "swe1" key
+    And I upload encrypted file to the LocalEGA inbox via SFTP
+    And I have CEGA MQ username and password
+    When I ingest file from the LocalEGA inbox using wrong encrypted checksum
+    Then ingestion failed
+```
+
+* (I.7) File found but its checksum doesn't match with the companion file.
+* (I.8) File found, no checksum supplied and no companion file.
+* (I.9) File found, its checksum is correct but the GPG decryption fails.
   > To be expanded, e.g.: keyserver communication fails (server is down, SSL encryption channel is not set up, etc.); GPG key not found, GPG key not unlocked, etc.
-* (F.9) File found, its checkusum is valid, the GPG decryption succeed but the checksum of the decrypted doesn't match with the supplied one -> forward an error message to a user
-* (F.10) File found, ..., but the checksum of the decrypted doesn't match with the companion file -> forward an error message to a user
-* (F.11) File found, ..., but re-encryption fails -> forward an error message to LocalEGA administrator
-  > To be expanded, e.g.: key is not found.
-* (F.12) Re-encryption failure due shortage in the staging area -> forward an error message to LocalEGA administrator
+* (I.10) File found, its checksum is valid, the GPG decryption succeed but the checksum of the decrypted doesn't match with the supplied one.
+* (I.11) File found, ..., but the checksum of the decrypted doesn't match with the companion file.
+* (I.12) File found, ..., but re-encryption fails.
+  > To be expanded, e.g.: the key is not found.
+* (I.13) Re-encryption failure due to a shortage in the staging area.
   > To be expanded, e.g.: disk is full, mount failed, etc.
-* (F.13) Moving to staging area failed -> forward an error message to LocalEGA administrator
+* (I.14) Moving to staging area failed.
   > To be expanded, e.g.: vault listener is down, vault disk is full, staging area mount failed, etc.
-* (F.14) Verification of the copied file in the vault failed -> forward an error message to LocalEGA administrator
+* (I.15) Verification of the copied file in the vault failed.
   > To be expanded, e.g.: the file was not fully copied, so its checksum failed (calculated at the re-encryption step)
-* (F.15) Database connection failed, so information about the file is not available -> forward an error message to LocalEGA administrator
+* (I.16) Database connection failed, so information about the file is not available.
+
+Data-Out ("Outgestion")
+==============
+TODO
 
 Robustness
 ==============
