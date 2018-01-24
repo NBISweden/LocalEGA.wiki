@@ -173,7 +173,13 @@ Feature: Ingestion
 
 Data-Out ("Outgestion")
 ==============
-TODO
+* (O.0) User retrieves the file and decrypts it successfully.
+* (O.1) User retrieves the file, but can't decrypt it:
+  - The file appeared to be encrypted with a wrong key.
+  - The file appeared to be encrypted with another algorithm.
+* (O.2) User tries to retrieve the file, but it's absent in the vault.
+* (O.3) User retrieves the file and decrypts it, but checksums don't match.
+* (O.4) Database connection failed, so information about the file is not available.
 
 Robustness
 ==============
