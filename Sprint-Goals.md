@@ -5,7 +5,7 @@ Feb 8 09:00
   * Meeting with Alexander Senf
   * Bootstrap script  
   * Decrypt file from our Vault 
-* Complete Skeikampenrunt tur 
+* _Complete Skeikampenrunt tur_ 
 
 # Sprint 21 Goals
 Jan 25 09:00
