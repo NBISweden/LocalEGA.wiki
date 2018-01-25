@@ -1,10 +1,11 @@
 # Sprint 22 Goals
 Feb 8 09:00
+
 * Implement "DATA OUT"
- * Meeting with Alexander Senf
- * Bootstrap script  
- * Decrypt file from our Vault 
-*  Complete Skeikampenrunt tur 
+  * Meeting with Alexander Senf
+  * Bootstrap script  
+  * Decrypt file from our Vault 
+* Complete Skeikampenrunt tur 
 
 # Sprint 21 Goals
 Jan 25 09:00
