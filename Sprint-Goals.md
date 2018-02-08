@@ -1,3 +1,14 @@
+# Sprint 23 Goals
+Feb 22 09:00 
+
+* Implement "DATA OUT"
+  * Meeting with Alexander Senf
+  * Bootstrap script  
+  * Decrypt file from our Vault 
+
+Uppsala E10:2309
+https://sunet.zoom.us/j/214422954
+
 # Sprint 22 Goals
 Feb 8 09:00
 
