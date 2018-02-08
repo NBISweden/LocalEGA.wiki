@@ -2,9 +2,15 @@
 Feb 22 09:00 
 
 * Implement "DATA OUT"
-  * Meeting with Alexander Senf
   * Bootstrap script  
+    * Fix jwt token authentication
   * Decrypt file from our Vault 
+    * Decrypt file from "EGA data api database"
+    * Connect EGA data api database to LEGA vault
+* Improve robustness
+  * Microservice "discovery/handling/monitoring/..." 
+    * Including error handling & service registration
+  * Alternative to GnuPG
 
 Uppsala E10:2309
 https://sunet.zoom.us/j/214422954
