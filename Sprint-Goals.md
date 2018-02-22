@@ -1,3 +1,20 @@
+# Sprint 24 Goals
+March 8 09:00
+
+* Read encrypted data from LEGA Vault
+  * Integrate LEGA ingestion micro services with EGA Data API (mount LEGA Vault)
+  * Read unencrypted test file from anywhere (LEGA Vault)
+  * Combine two above steps
+  
+* Data in: CEGA Submission portal
+  * Make a list of changes related to adding LEGA specificities to CEGA Submission portal
+  * Trigger new submission from CEGA Submission portal 
+  * Show file status in user interface
+
+* Wrap up
+  * GnuPG alternative 
+  * EGA Data API bootstrap script (reviewed and merged before Friday 29th)
+
 # Sprint 23 Goals
 Feb 22 09:00 
 
@@ -219,4 +236,3 @@ Sprint review **12 June, 14:00**
 * Lock inbox instead of moving to staging area
 * deploy a real demo with fake data all the way
 * Start setting up deployment strategy
-
