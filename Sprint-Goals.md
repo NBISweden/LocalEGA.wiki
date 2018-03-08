@@ -1,3 +1,21 @@
+# Sprint 25
+March 22 09:00
+
+* Connect Vault of LEGA ingestion to data out
+  * Study how Vault volume could be shared between data in and data out (due Tuesday 13th)  
+  * Use Central EGA stable ids for ingested files
+  * Implement the solution
+
+* Use data in key service in data out
+  * Study how to share Docker-Compose network (due Tuesday 13th)
+  * Integrate data out to data in key service
+
+* Rounding up for the demo 
+  * Update documentation
+  * Merge all existing code 
+  * Unit tests for PGP script 
+
+
 # Sprint 24 Goals
 March 8 09:00
 
