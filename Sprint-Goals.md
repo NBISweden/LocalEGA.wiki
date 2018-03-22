@@ -1,3 +1,21 @@
+# Sprint 26 Demo
+April 12 09:00
+
+* Prepare a demo setup
+  - Fix the problem in EGA Data API
+  - Push CEGA to implement submission trigger from LEGA so we can demo the user interface
+  - Plan and prepare the file upload 
+  - Figure out where to run the demo 
+  - Prepare the FUSE client access 
+  - (Plan and prepare file encryption for the demo (e.g. LEGA "cryptor"))
+  - Record a backup video
+  
+* Restructure repositories: 
+  - add unit tests in same language as LEGA implementation 
+  - move integration tests to another 
+  - move deployments to another repository and document them  
+
+
 # Sprint 25
 March 22 09:00
 
