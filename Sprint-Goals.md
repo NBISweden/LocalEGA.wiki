@@ -1,3 +1,22 @@
+# Sprint 27 Release
+April 26 09:00
+
+* Tests
+  - Review the [test list](https://github.com/NBISweden/LocalEGA/wiki/Testing-LocalEGA) and implement missing ones (unit tests and integration tests)
+  - Fix issues with existing test (e.g. with big files)
+
+* Deployment
+  - Provide a mock of S3 interface for Docker
+  - Create a plan for implementing S3 interface  
+  - Compare different deployment methods 
+ 
+* LEGA crypto 
+   - Stabilise the code (e.g. memory usage)
+   - Stabilise the key infrastructure (e.g. no plain text passphrases)  
+   - Write unit tests 
+
+* Make a release, write release notes and tag a version 
+
 # Sprint 26 Demo
 April 12 09:00
 
