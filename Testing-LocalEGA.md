@@ -103,7 +103,7 @@ Feature: Ingestion
     And I have CEGA MQ username and password
     And I ingest file from the LocalEGA inbox using correct encrypted checksum
     When I retrieve ingestion information
-    Then the ingestion status is "Received"
+    Then the ingestion status is "Error"
 
   Scenario: I.2 User ingests file encrypted with OpenPGP using a wrong key
     Given I am a user of LocalEGA instances:
@@ -176,23 +176,50 @@ Feature: Ingestion
     And I ingest file from the LocalEGA inbox using wrong encrypted checksum
     When I retrieve ingestion information
     Then the ingestion status is "Error"
+
+  Scenario: I.7 User ingests file encrypted with OpenPGP using a correct key, but raw checksum doesn't match with the supplied one
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+    And I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    And I connect to the LocalEGA inbox via SFTP using private key
+    And I have a file encrypted with OpenPGP using a "swe1" key
+    And I upload encrypted file to the LocalEGA inbox via SFTP
+    And I have CEGA MQ username and password
+    And I ingest file from the LocalEGA inbox without providing raw checksum
+    When I retrieve ingestion information
+    Then the ingestion status is "Error"
+
+  Scenario: I.8 User ingests file encrypted with OpenPGP using a correct key, but encrypted checksum doesn't match with the supplied one
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+    And I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    And I connect to the LocalEGA inbox via SFTP using private key
+    And I have a file encrypted with OpenPGP using a "swe1" key
+    And I upload encrypted file to the LocalEGA inbox via SFTP
+    And I have CEGA MQ username and password
+    And I ingest file from the LocalEGA inbox without providing encrypted checksum
+    When I retrieve ingestion information
+    Then the ingestion status is "Error"
 ```
 
-* (I.7) File found but its checksum doesn't match with the companion file.
-* (I.8) File found, no checksum supplied and no companion file.
-* (I.9) File found, its checksum is correct but the GPG decryption fails.
+* (I.9) File found but its checksum doesn't match with the companion file.
+* (I.10) File found, its checksum is correct but the GPG decryption fails.
   > To be expanded, e.g.: keyserver communication fails (server is down, SSL encryption channel is not set up, etc.); GPG key not found, GPG key not unlocked, etc.
-* (I.10) File found, its checksum is valid, the GPG decryption succeed but the checksum of the decrypted doesn't match with the supplied one.
-* (I.11) File found, ..., but the checksum of the decrypted doesn't match with the companion file.
-* (I.12) File found, ..., but re-encryption fails.
+* (I.11) File found, its checksum is valid, the GPG decryption succeed but the checksum of the decrypted doesn't match with the supplied one.
+* (I.12) File found, ..., but the checksum of the decrypted doesn't match with the companion file.
+* (I.13) File found, ..., but re-encryption fails.
   > To be expanded, e.g.: the key is not found.
-* (I.13) Re-encryption failure due to a shortage in the staging area.
+* (I.14) Re-encryption failure due to a shortage in the staging area.
   > To be expanded, e.g.: disk is full, mount failed, etc.
-* (I.14) Moving to staging area failed.
+* (I.15) Moving to staging area failed.
   > To be expanded, e.g.: vault listener is down, vault disk is full, staging area mount failed, etc.
-* (I.15) Verification of the copied file in the vault failed.
+* (I.16) Verification of the copied file in the vault failed.
   > To be expanded, e.g.: the file was not fully copied, so its checksum failed (calculated at the re-encryption step)
-* (I.16) Database connection failed, so information about the file is not available.
+* (I.17) Database connection failed, so information about the file is not available.
 
 Data-Out ("Outgestion")
 ==============
