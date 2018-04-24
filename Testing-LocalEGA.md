@@ -177,7 +177,7 @@ Feature: Ingestion
     When I retrieve ingestion information
     Then the ingestion status is "Error"
 
-  Scenario: I.7 User ingests file encrypted with OpenPGP using a correct key, but raw checksum doesn't match with the supplied one
+  Scenario: I.7 User ingests file encrypted with OpenPGP using a correct key, but raw checksum isn't provided
     Given I am a user of LocalEGA instances:
       | swe1 |
     And I have an account at Central EGA
@@ -191,7 +191,7 @@ Feature: Ingestion
     When I retrieve ingestion information
     Then the ingestion status is "Error"
 
-  Scenario: I.8 User ingests file encrypted with OpenPGP using a correct key, but encrypted checksum doesn't match with the supplied one
+  Scenario: I.8 User ingests file encrypted with OpenPGP using a correct key, but encrypted checksum isn't provided
     Given I am a user of LocalEGA instances:
       | swe1 |
     And I have an account at Central EGA
@@ -204,22 +204,37 @@ Feature: Ingestion
     And I ingest file from the LocalEGA inbox without providing encrypted checksum
     When I retrieve ingestion information
     Then the ingestion status is "Error"
+
+  Scenario: I.9 User ingests file encrypted with OpenPGP using a correct key and providing checksums as companion files
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+    And I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    And I connect to the LocalEGA inbox via SFTP using private key
+    And I have a file encrypted with OpenPGP using a "swe1" key
+    And I upload encrypted file to the LocalEGA inbox via SFTP
+    And I upload companion files to the LocalEGA inbox via SFTP
+    And I have CEGA MQ username and password
+    And I ingest file from the LocalEGA inbox without providing checksums
+    When I retrieve ingestion information
+    Then the ingestion status is "Archived"
+    And the raw checksum matches
+    And the encrypted checksum matches
+    And and the file header matches
 ```
 
-* (I.9) File found but its checksum doesn't match with the companion file.
 * (I.10) File found, its checksum is correct but the GPG decryption fails.
   > To be expanded, e.g.: keyserver communication fails (server is down, SSL encryption channel is not set up, etc.); GPG key not found, GPG key not unlocked, etc.
-* (I.11) File found, its checksum is valid, the GPG decryption succeed but the checksum of the decrypted doesn't match with the supplied one.
-* (I.12) File found, ..., but the checksum of the decrypted doesn't match with the companion file.
-* (I.13) File found, ..., but re-encryption fails.
+* (I.11) File found, ..., but re-encryption fails.
   > To be expanded, e.g.: the key is not found.
-* (I.14) Re-encryption failure due to a shortage in the staging area.
+* (I.12) Re-encryption failure due to a shortage in the staging area.
   > To be expanded, e.g.: disk is full, mount failed, etc.
-* (I.15) Moving to staging area failed.
+* (I.13) Moving to staging area failed.
   > To be expanded, e.g.: vault listener is down, vault disk is full, staging area mount failed, etc.
-* (I.16) Verification of the copied file in the vault failed.
+* (I.14) Verification of the copied file in the vault failed.
   > To be expanded, e.g.: the file was not fully copied, so its checksum failed (calculated at the re-encryption step)
-* (I.17) Database connection failed, so information about the file is not available.
+* (I.15) Database connection failed, so information about the file is not available.
 
 Data-Out ("Outgestion")
 ==============
