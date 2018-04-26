@@ -1,3 +1,15 @@
+# Sprint 28
+May 16th 09:00
+
+* Deployment:
+  - Compare different deployment methods (e.g. swarm, kubernetes, openstack ; also in term of configs)
+  - Investigate network separation with Docker
+
+* Tests: continue with integration/unit testing
+
+* Documenting the communication between LEGA <-> CEGA (e.g. messages)
+* Make a release, write release notes and tag a version 
+
 # Sprint 27 Release
 April 26 09:00
 
