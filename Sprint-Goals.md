@@ -2,7 +2,7 @@
 May 16th 09:00
 
 * Deployment:
-  - Compare different deployment methods (e.g. swarm, kubernetes, openstack ; also in term of configs)
+  - Compare different deployment methods (e.g. Docker Swarm, Kubernetes, OpenStack; also in term of configs)
   - Investigate network separation with Docker
 
 * Tests: continue with integration/unit testing
