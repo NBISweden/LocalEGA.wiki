@@ -227,6 +227,57 @@ Feature: Ingestion
     And the raw checksum matches
     And the encrypted checksum matches
     And and the file header matches
+
+  Scenario: I.10 User ingests file encrypted with OpenPGP using a correct key and checksums, but the keyserver doesn't respond
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+    And I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    And I connect to the LocalEGA inbox via SFTP using private key
+    And I have a file encrypted with OpenPGP using a "swe1" key
+    And I upload encrypted file to the LocalEGA inbox via SFTP
+    And I upload companion files to the LocalEGA inbox via SFTP
+    And I have CEGA MQ username and password
+    And I turn off the keyserver
+    And I ingest file from the LocalEGA inbox without providing checksums
+    And I turn on the keyserver
+    When I retrieve ingestion information
+    Then the ingestion status is "Error"
+
+  Scenario: I.13 User ingests file encrypted with OpenPGP using a correct key and checksums, but the vault listener is down
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+    And I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    And I connect to the LocalEGA inbox via SFTP using private key
+    And I have a file encrypted with OpenPGP using a "swe1" key
+    And I upload encrypted file to the LocalEGA inbox via SFTP
+    And I upload companion files to the LocalEGA inbox via SFTP
+    And I have CEGA MQ username and password
+    And I turn off the vault listener
+    And I ingest file from the LocalEGA inbox without providing checksums
+    And I turn on the vault listener
+    When I retrieve ingestion information
+    Then the ingestion status is "NoEntry"
+
+  Scenario: I.15 User ingests file encrypted with OpenPGP using a correct key and checksums, but the database doesn't respond
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+    And I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    And I connect to the LocalEGA inbox via SFTP using private key
+    And I have a file encrypted with OpenPGP using a "swe1" key
+    And I upload encrypted file to the LocalEGA inbox via SFTP
+    And I upload companion files to the LocalEGA inbox via SFTP
+    And I have CEGA MQ username and password
+    And I turn off the database
+    And I ingest file from the LocalEGA inbox without providing checksums
+    And I turn on the database
+    When I retrieve ingestion information
+    Then the ingestion status is "NoEntry"
 ```
 
 * (I.10) File found, its checksum is correct but the GPG decryption fails.
@@ -254,7 +305,47 @@ Data-Out ("Outgestion")
 Robustness
 ==============
 
-* (R.0) Everything works after a system reboot (manual or accidental power outage).
+```gherkin
+Feature: Robustness
+  As a user I want the system to be robust and fault-tolerant
+
+  Scenario: R.0 User ingests file encrypted with OpenPGP using a correct key and providing checksums as companion files after full system restart
+    Given I am a user of LocalEGA instances:
+      | swe1 |
+    And I have an account at Central EGA
+    And I want to work with instance "swe1"
+    And I have correct private key
+    And the system is restarted
+    And I connect to the LocalEGA inbox via SFTP using private key
+    And I have a file encrypted with OpenPGP using a "swe1" key
+    And I upload encrypted file to the LocalEGA inbox via SFTP
+    And I upload companion files to the LocalEGA inbox via SFTP
+    And I have CEGA MQ username and password
+    And I ingest file from the LocalEGA inbox without providing checksums
+    When I retrieve ingestion information
+    Then the ingestion status is "Archived"
+    And the raw checksum matches
+    And the encrypted checksum matches
+    And and the file header matches
+#
+#  Scenario: R.2 User ingests a big file encrypted with OpenPGP using a correct key and providing checksums as companion files
+#    Given I am a user of LocalEGA instances:
+#      | swe1 |
+#    And I have an account at Central EGA
+#    And I want to work with instance "swe1"
+#    And I have correct private key
+#    And I connect to the LocalEGA inbox via SFTP using private key
+#    And I have a big file encrypted with OpenPGP using a "swe1" key
+#    And I upload encrypted file to the LocalEGA inbox via SFTP
+#    And I upload companion files to the LocalEGA inbox via SFTP
+#    And I have CEGA MQ username and password
+#    And I ingest file from the LocalEGA inbox without providing checksums
+#    When I retrieve ingestion information
+#    Then the ingestion status is "Archived"
+#    And the raw checksum matches
+#    And the encrypted checksum matches
+#    And and the file header matches
+```
 * (R.1) Some components are restarted (especially the database, but also the ingestion workers or the vault).
 * (R.2) Stress tests:
   - (R.2a) ingesting a big file.
