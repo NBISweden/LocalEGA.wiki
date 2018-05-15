@@ -11,3 +11,6 @@
 ## Tryggve2 Sensitive Data Archiving
 * [Tryggve2 Local EGA Folder](https://drive.google.com/drive/u/0/folders/0B9tCS2R8WVYFVXR0N0dzQnJMZHM)
 * [Sprint review presentations](https://drive.google.com/drive/u/0/folders/1AmmxR8QflO5yUBGIUY3Pd89XpxitNUhL)
+
+## Tools
+* [Makefile for files encryption, uploading and ingestion](https://gist.github.com/blankdots/bb4714b95899fd4e8e100d5961420183)
