@@ -1,3 +1,20 @@
+# Sprint 29
+May 31st 09:00
+
+* Config server 
+  - Implement support for Spring config server 
+  - Get rid of mounting files inside containers 
+
+* Deployment 
+  - Make containers work without the root permissions 
+  - Get rid of capabilities and privileged devices in docker-compose file
+
+* Implement first version of GA4GH Crypt encryption/decryption 
+
+* Make a release, write release notes and tag a version    
+
+* (Implement support for storing files using S3 interface)
+
 # Sprint 28
 May 16th 09:00
 
