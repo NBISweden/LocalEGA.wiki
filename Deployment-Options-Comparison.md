@@ -1,7 +1,7 @@
 ### Comparing Docker swarm concepts to Kubernetes
 
 ![Swarm_Kubernetes](https://i.stack.imgur.com/s0TJ1.png)
-In terms of load balancing Kubernetes does have an [Ingress controller](https://kubernetes.io/docs/concepts/services-networking/ingress/) but supports a deployed Load Balancer service
+In terms of load balancing Kubernetes does have an [Ingress controller](https://kubernetes.io/docs/concepts/services-networking/ingress/) but supports a deployed [Load Balancer service](https://kubernetes.io/docs/tasks/access-application-cluster/create-external-load-balancer/), one can use an [NGNIX as a load balancer](https://www.nginx.com/blog/docker-swarm-load-balancing-nginx-plus/).
 
 #### References
 * https://stackoverflow.com/questions/45079988/kubernetes-ingress-vs-load-balancer
