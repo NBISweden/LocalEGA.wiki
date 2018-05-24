@@ -62,68 +62,66 @@ interval = 20 # in seconds
 
 ### LocalEGA
 
-| Variable                   | Default Value                      | Description                |
-|----------------------------|------------------------------------|----------------------------|
-| DB_INSTANCE                | ega-db                             | used by Postgres and Inbox |
-| MQ_INSTANCE                | ega-mq                             | used by Worker and Vault   |
-| KEYSERVER_INSTANCE         | ega-keys                           | used by Worker             |
-| INBOX_PATH                 | /ega/inbox/%(user_id)s             |                            |
-| INBOX_staging              | /ega/staging                       |                            |
-| INBOX_DECRYPT_CMD          | python -u -m lega.openpgp %(file)s |                            |
-| VAULT_PATH                 | /ega/vault                         |                            |
-| BROKER_ENABLE_SSL          | no                                 |                            |
-| BROKER_HOST                | ega_mq                             |                            |
-| BROKER_PORT                | 5672                               |                            |
-| BROKER_USERNAME            |                                    |                            |
-| BROKER_PASSWORD            |                                    |                            |
-| BROKER_VHOST               | /                                  |                            |
-| BROKER_HEARTBEAT           | 0                                  |                            |
-| BROKER_CONNECTION_ATTEMPTS | 2                                  |                            |
-| POSTGRES_HOST              | localhost                          |                            |
-| POSTGRES_PORT              | 5432                               |                            |
-| POSTGRES_USER              |                                    |                            |
-| POSTGRES_PASSWORD          |                                    |                            |
-| POSTGRES_DBNAME            | lega                               |                            |
-| POSTGRES_TRY               | 1                                  |                            |
-| POSTGRES_TRY_INTERVAL      | 1                                  |                            |
-| KEYSERVER_ENDPOINT_PGP     | https://ega-keys/retrieve/pgp/%s   |                            |
-| KEYSERVER_ENDPOINT_RSA     | https://ega-keys/active/rsa        |                            |
-| KEYSERVER_SSL_CERTFILE     | /etc/ega/ssl.cert                  |                            |
-| KEYSERVER_SSL_KEYFILE      | /etc/ega/ssl.key                   |                            |
-| KEYSERVER_HOST             | 0.0.0.0                            |                            |
-| KEYSERVER_PORT             | 443                                |                            |
-| KEYSERVER_HEALTH_ENDPOINT  | /health                            |                            |
-| KEYSERVER_STATUS_ENDPOINT  | /health                            |                            |
-| EUREKA_ENDPOINT            | http://localhost:8761              |                            |
-| EUREKA_INTERVAL            | 20                                 |                            |
+| Variable                     | Default Value                      | Description                |
+|------------------------------|------------------------------------|----------------------------|
+| `DB_INSTANCE`                | `ega-db`                             | used by Postgres and Inbox |
+| `MQ_INSTANCE`                | `ega-mq`                             | used by Worker and Vault   |
+| `KEYSERVER_INSTANCE`         | `ega-keys`                           | used by Worker             |
+| `INBOX_PATH`                 | `/ega/inbox/%(user_id)s`             |                            |
+| `INBOX_STAGING`              | `/ega/staging`                       |                            |
+| `INBOX_DECRYPT_CMD`          | `python -u -m lega.openpgp %(file)s` |                            |
+| `VAULT_PATH`                 | `/ega/vault`                         |                            |
+| `BROKER_ENABLE_SSL`          | `no`                                 |                            |
+| `BROKER_HOST`                | `ega_mq`                             |                            |
+| `BROKER_PORT`                | `5672`                               |                            |
+| `BROKER_USERNAME`            |                                      |                            |
+| `BROKER_PASSWORD`            |                                      |                            |
+| `BROKER_VHOST`               | `/`                                  |                            |
+| `BROKER_HEARTBEAT`           | `0`                                  |                            |
+| `BROKER_CONNECTION_ATTEMPTS` | `2`                                  |                            |
+| `POSTGRES_HOST`              | `localhost`                          |                            |
+| `POSTGRES_PORT`              | `5432`                               |                            |
+| `POSTGRES_USER`              |                                      |                            |
+| `POSTGRES_PASSWORD`          |                                      |                            |
+| `POSTGRES_DBNAME`            | `lega`                               |                            |
+| `POSTGRES_TRY`               | `1`                                  |                            |
+| `POSTGRES_TRY_INTERVAL`      | `1`                                  |                            |
+| `KEYSERVER_ENDPOINT_PGP`     | `https://ega-keys/retrieve/pgp/%s`   |                            |
+| `KEYSERVER_ENDPOINT_RSA`     | `https://ega-keys/active/rsa`        |                            |
+| `KEYSERVER_SSL_CERTFILE`     | `/etc/ega/ssl.cert`                  |                            |
+| `KEYSERVER_SSL_KEYFILE`      | `/etc/ega/ssl.key`                   |                            |
+| `KEYSERVER_HOST`             | `0.0.0.0`                            |                            |
+| `KEYSERVER_PORT`             | `443`                                |                            |
+| `KEYSERVER_HEALTH_ENDPOINT`  | `/health`                            |                            |
+| `KEYSERVER_STATUS_ENDPOINT`  | `/health`                            |                            |
+| `EUREKA_ENDPOINT`            | `http://localhost:8761`              |                            |
+| `EUREKA_INTERVAL`            | `20`                                 |                            |
 
 ### CEGA
 
-| Variable                  | Description                                                           |
-|---------------------------|-----------------------------------------------------------------------|
-| CEGA_MQ_USER              | User used by LocalEGA instance to identify at the CEGA Message Broker |
-| CEGA_MQ_PASSWORD          |                                                                       |
-| CEGA_REST_PASSWORD        | currently used in the form CEGA_REST_{INSTANCE}_PASSWORD              |
-| CEGA_ENDPOINT             |                                                                       |
-| CEGA_ENDPOINT_CREDS       |                                                                       |
-| CEGA_ENDPOINT_JSON_PASSWD |                                                                       |
-| CEGA_ENDPOINT_JSON_PUBKEY |                                                                       |
+| Variable                    | Description                                                           |
+|-----------------------------|-----------------------------------------------------------------------|
+| `CEGA_MQ_USER`              | User used by LocalEGA instance to identify at the CEGA Message Broker |
+| `CEGA_MQ_PASSWORD`          |                                                                       |
+| `CEGA_REST_PASSWORD`        | Currently used in the form `CEGA_REST_{INSTANCE}_PASSWORD`            |
+| `CEGA_ENDPOINT`             |                                                                       |
+| `CEGA_ENDPOINT_CREDS`       |                                                                       |
+| `CEGA_ENDPOINT_JSON_PASSWD` |                                                                       |
+| `CEGA_ENDPOINT_JSON_PUBKEY` |                                                                       |
 
 ### Other Variables
 
-```
----------------------------------------------
-PGP_PASSPHRASE
-PGP_NAME
-PGP_COMMENT
-PGP_EMAIL
-SSL_SUBJ
----------------------------------------------
-MINIO_ACCESS_KEY
-MINIO_SECRET_KEY
----------------------------------------------
-DOCKER_PORT_inbox
-DOCKER_PORT_mq
-DOCKER_PORT_minio
-DOCKER_PORT_kibana
+| Variable                    | Description                                                           |
+|-----------------------------|-----------------------------------------------------------------------|
+| `PGP_PASSPHRASE`            |                                                                       |
+| `PGP_NAME`                  |                                                                       |
+| `PGP_COMMENT`               |                                                                       |
+| `PGP_EMAIL`                 |                                                                       |
+| `SSL_SUBJ`                  |                                                                       |
+| `MINIO_ACCESS_KEY`          |                                                                       |
+| `MINIO_SECRET_KEY`          |                                                                       |
+| `DOCKER_PORT_inbox`         |                                                                       |
+| `DOCKER_PORT_mq`            |                                                                       |
+| `DOCKER_PORT_minio`         |                                                                       |
+| `DOCKER_PORT_kibana`        |                                                                       |
 ```
