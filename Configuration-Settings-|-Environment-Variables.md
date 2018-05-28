@@ -83,7 +83,7 @@ interval = 20 # in seconds
 | `POSTGRES_PORT`              | `5432`                               |                            |
 | `POSTGRES_USER`              |                                      |                            |
 | `POSTGRES_PASSWORD`          |                                      |                            |
-| `POSTGRES_DBNAME`            | `lega`                               |                            |
+| `POSTGRES_DB`                | `lega`                               |                            |
 | `POSTGRES_TRY`               | `1`                                  |                            |
 | `POSTGRES_TRY_INTERVAL`      | `1`                                  |                            |
 | `KEYSERVER_ENDPOINT_PGP`     | `https://ega-keys/retrieve/pgp/%s`   |                            |
