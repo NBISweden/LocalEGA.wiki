@@ -12,7 +12,7 @@ Table of Contents
 # log = /path/to/logger.yml or keyword (like 'default', 'debug', 'logstash', 'silent' or 'logger')
 log = nope
 
-[inbox]
+[ingestion]
 path = /ega/inbox/%(user_id)s
 staging = /ega/staging
 
@@ -67,9 +67,9 @@ interval = 20 # in seconds
 | `DB_INSTANCE`                | `ega-db`                             | used by Postgres and Inbox |
 | `MQ_INSTANCE`                | `ega-mq`                             | used by Worker and Vault   |
 | `KEYSERVER_INSTANCE`         | `ega-keys`                           | used by Worker             |
-| `INBOX_PATH`                 | `/ega/inbox/%(user_id)s`             |                            |
-| `INBOX_STAGING`              | `/ega/staging`                       |                            |
-| `INBOX_DECRYPT_CMD`          | `python -u -m lega.openpgp %(file)s` |                            |
+| `INGESTION_PATH`             | `/ega/inbox/%(user_id)s`             |                            |
+| `INGESTION_STAGING`          | `/ega/staging`                       |                            |
+| `INGESTION_DECRYPT_CMD`      | `python -u -m lega.openpgp %(file)s` |                            |
 | `VAULT_PATH`                 | `/ega/vault`                         |                            |
 | `BROKER_ENABLE_SSL`          | `no`                                 |                            |
 | `BROKER_HOST`                | `ega_mq`                             |                            |
