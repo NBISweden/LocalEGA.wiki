@@ -1,3 +1,16 @@
+# Sprint 30 
+June 21st 09:00
+
+* Deployment
+  - Separate production deployment from development (including documentation)
+  - Make deployment work in SUNET (deploying the cluster, providing the configuration files, shared volumes, network, etc)
+  - Make deployment work in CSC (Rahti or cPouta) 
+  - Explore deployment options for TSD  
+
+* Integrate Local EGA cryptor and S3 interface to the ingestion 
+* Start implementing the "GA4GH cryptor model" to Local EGA ingestion 
+* Write unit tests for Local EGA cryptor  
+
 # Sprint 29
 May 31st 09:00
 
