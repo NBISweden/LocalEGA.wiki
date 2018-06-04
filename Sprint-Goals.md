@@ -9,7 +9,8 @@ June 21st 09:00
 
 * Integrate Local EGA cryptor and S3 interface to the ingestion 
 * Start implementing the "GA4GH cryptor model" to Local EGA ingestion 
-* Write unit tests for Local EGA cryptor  
+* Write unit tests for Local EGA cryptor
+* Create mockups of Data Out API
 
 # Sprint 29
 May 31st 09:00
