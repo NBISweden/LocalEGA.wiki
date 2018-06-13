@@ -9,18 +9,38 @@ Table of Contents
 
 ```
 [DEFAULT]
-# log = /path/to/logger.yml or keyword (like 'default', 'debug', 'logstash', 'silent' or 'logger')
+# log = /path/to/logger.yml or keyword (like 'default', 'debug', 'logstash', 'silent')
 log = nope
 
 [ingestion]
-path = /ega/inbox/%(user_id)s
-staging = /ega/staging
+do_checksum = False
 
-#decrypt_cmd = gpg --decrypt %(file)s
-decrypt_cmd = python -u -m lega.openpgp %(file)s
+[quality_control]
+keyserver_endpoint = https://ega_keys:9000/retrieve/%s/private
+verify_certificate = False
+
+[inbox]
+location = /ega/inbox/%s
+mode = 2750
 
 [vault]
-path = /ega/vault
+###########################
+# Back by POSIX fs
+###########################
+location = /ega/vault
+mode = 2750
+driver = FileStorage
+
+###########################
+# Backed by S3
+###########################
+# driver = S3Storage
+url = http://ega_vault_s3:9000
+region = lega
+bucket = lega
+access_key = LEGA-VAULT-ACCESS-KEY
+secret_key = LEGA-VAULT-SECRET-KEY
+chunk_size = 4194304
 
 ## Connecting to Local Broker
 [broker]
@@ -30,7 +50,8 @@ port = 5672
 username = guest
 password = guest
 vhost = /
-connection_attempts = 2
+connection_attempts = 10
+retry_delay = 10
 heartbeat = 0
 
 [postgres]
@@ -39,12 +60,10 @@ port = 5432
 user = admin
 password = secret
 db = lega
-try = 1
+try = 2
 try_interval = 1
 
 [keyserver]
-endpoint_pgp = https://ega-keys/retrieve/pgp/%s
-endpoint_rsa = https://ega-keys/active/rsa
 ssl_certfile = /etc/ega/ssl.cert
 ssl_keyfile = /etc/ega/ssl.key
 host = 0.0.0.0
@@ -54,48 +73,62 @@ health_endpoint = /health
 status_endpoint = /health
 
 [eureka]
-endpoint = http://localhost:8761 # The port for Spring Eureka server is 8761
-interval = 20 # in seconds
+endpoint = http://localhost:8761
+# in seconds
+interval = 20
 ```
 
 ## Environment Variables
 
 ### LocalEGA
 
-| Variable                     | Default Value                      | Description                |
-|------------------------------|------------------------------------|----------------------------|
-| `DB_INSTANCE`                | `ega-db`                             | used by Postgres and Inbox |
-| `MQ_INSTANCE`                | `ega-mq`                             | used by Worker and Vault   |
-| `KEYSERVER_INSTANCE`         | `ega-keys`                           | used by Worker             |
-| `INGESTION_PATH`             | `/ega/inbox/%(user_id)s`             |                            |
-| `INGESTION_STAGING`          | `/ega/staging`                       |                            |
-| `INGESTION_DECRYPT_CMD`      | `python -u -m lega.openpgp %(file)s` |                            |
-| `VAULT_PATH`                 | `/ega/vault`                         |                            |
-| `BROKER_ENABLE_SSL`          | `no`                                 |                            |
-| `BROKER_HOST`                | `ega_mq`                             |                            |
-| `BROKER_PORT`                | `5672`                               |                            |
-| `BROKER_USERNAME`            |                                      |                            |
-| `BROKER_PASSWORD`            |                                      |                            |
-| `BROKER_VHOST`               | `/`                                  |                            |
-| `BROKER_HEARTBEAT`           | `0`                                  |                            |
-| `BROKER_CONNECTION_ATTEMPTS` | `2`                                  |                            |
-| `POSTGRES_HOST`              | `localhost`                          |                            |
-| `POSTGRES_PORT`              | `5432`                               |                            |
-| `POSTGRES_USER`              |                                      |                            |
-| `POSTGRES_PASSWORD`          |                                      |                            |
-| `POSTGRES_DB`                | `lega`                               |                            |
-| `POSTGRES_TRY`               | `1`                                  |                            |
-| `POSTGRES_TRY_INTERVAL`      | `1`                                  |                            |
-| `KEYSERVER_ENDPOINT_PGP`     | `https://ega-keys/retrieve/pgp/%s`   |                            |
-| `KEYSERVER_ENDPOINT_RSA`     | `https://ega-keys/active/rsa`        |                            |
-| `KEYSERVER_SSL_CERTFILE`     | `/etc/ega/ssl.cert`                  |                            |
-| `KEYSERVER_SSL_KEYFILE`      | `/etc/ega/ssl.key`                   |                            |
-| `KEYSERVER_HOST`             | `0.0.0.0`                            |                            |
-| `KEYSERVER_PORT`             | `443`                                |                            |
-| `KEYSERVER_HEALTH_ENDPOINT`  | `/health`                            |                            |
-| `KEYSERVER_STATUS_ENDPOINT`  | `/health`                            |                            |
-| `EUREKA_ENDPOINT`            | `http://localhost:8761`              |                            |
-| `EUREKA_INTERVAL`            | `20`                                 |                            |
+| Variable                             | Default Value                              | Description                  |
+|--------------------------------------|--------------------------------------------|------------------------------|
+| `QUALITY_CONTROL_KEYSERVER_ENDPOINT` | `https://ega_keys:9000/retrieve/%s/private`|                              |
+| `QUALITY_CONTROL_VERIFY_CERTIFICATE` | `False`                                    |                              | 
+| `LEGA_PASSWORD`                      |                                            | used by Keyserver and verify |
+| `DB_INSTANCE`                        | `ega-db`                                   | used by Postgres and Inbox   |
+| `MQ_INSTANCE`                        | `ega-mq`                                   | used by Worker and Vault     |
+| `KEYSERVER_INSTANCE`                 | `ega-keys`                                 | used by Worker               |
+| `INBOX_LOCATION`                     | `/ega/inbox/%s`                            |                              |
+| `INBOX_MODE`                         | `2750`                                     |                              |
+| `VAULT_MODE`                         | `2750`                                     |                              |
+| `VAULT_DRIVER`                       | `FileStorage`                              |                              |
+| `VAULT_LOCATION`                     | `/ega/vault`                               |                              |
+| `VAULT_URL`                          | `http://ega_vault_s3:9000`                 |                              |
+| `VAULT_REGION`                       | `lega`                                     |                              |
+| `VAULT_BUCKET`                       | `lega`                                     |                              |
+| `VAULT_ACCESS_KEY`                   | `LEGA-VAULT-ACCESS-KEY`                    |                              |
+| `VAULT_SECRET_KEY`                   | `LEGA-VAULT-SECRET-KEY`                    |                              |
+| `VAULT_CHUNK_SIZE`                   | `4194304`                                  |                              |
+| `BROKER_ENABLE_SSL`                  | `no`                                       |                              |
+| `BROKER_HOST`                        | `ega_mq`                                   |                              |
+| `BROKER_PORT`                        | `5672`                                     |                              |
+| `BROKER_USERNAME`                    |                                            |                              |
+| `BROKER_PASSWORD`                    |                                            |                              |
+| `BROKER_VHOST`                       | `/`                                        |                              |
+| `BROKER_HEARTBEAT`                   | `0`                                        |                              |
+| `BROKER_RETRY_DELAY`                 | `10`                                       |                              |
+| `BROKER_CONNECTION_ATTEMPTS`         | `10`                                       |                              |
+| `POSTGRES_HOST`                      | `localhost`                                |                              |
+| `POSTGRES_PORT`                      | `5432`                                     |                              |
+| `POSTGRES_USER`                      | `admin`                                    |                              |
+| `POSTGRES_PASSWORD`                  | `secret`                                   |                              |
+| `POSTGRES_DB`                        | `lega`                                     |                              |
+| `POSTGRES_TRY`                       | `2`                                        |                              |
+| `POSTGRES_TRY_INTERVAL`              | `1`                                        |                              |
+| `KEYSERVER_SSL_CERTFILE`             | `/etc/ega/ssl.cert`                        |                              |
+| `KEYSERVER_SSL_KEYFILE`              | `/etc/ega/ssl.key`                         |                              |
+| `KEYSERVER_HOST`                     | `0.0.0.0`                                  |                              |
+| `KEYSERVER_PORT`                     | `443`                                      |                              |
+| `KEYSERVER_HEALTH_ENDPOINT`          | `/health`                                  |                              |
+| `KEYSERVER_STATUS_ENDPOINT`          | `/health`                                  |                              |
+| `EUREKA_ENDPOINT`                    | `http://localhost:8761`                    |                              |
+| `EUREKA_INTERVAL`                    | `20`                                       |                              |
+| `S3_ACCESS_KEY`                      |                                            |                              |
+| `S3_SECRET_KEY`                      |                                            |                              |
+| `AWS_ACCESS_KEY_ID`                  |                                            |                              |
+| `AWS_SECRET_ACCESS_KEY`              |                                            |                              |
 
 ### CEGA
 
