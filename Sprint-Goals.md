@@ -1,3 +1,13 @@
+# Sprint 31
+July 5th 09:00
+
+* Quality control: Finnish the PR 
+* Deployment 
+  - Study possibilities for adding alternative to FUSE-based notification mechanism in ingestion to something else 
+  - Continue deployment work in Rahti and in SUNET
+* Draw a picture about LEGA storage architecture 
+
+
 # Sprint 30 
 June 21st 09:00
 
