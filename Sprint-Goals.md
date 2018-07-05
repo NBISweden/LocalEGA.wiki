@@ -1,3 +1,20 @@
+# Sprint 32
+July 19th 09:00
+
+* Continue Deployment
+  - test the functionality of the deployed solution (if it is still there)
+  - Deploy SUNET
+* Fuse Inbox alternative (cron job)
+* (EGA) Data out API
+  - make it possible to disable Netflix OSS
+  - debugging more human
+  - bring the code to ega-data-api repo and create hierarchical Maven project
+  - database schema planning
+* Fix the Calendar
+  - make it suitable for UK time
+* (Bonus) Write a design document about deployment https://github.com/NBISweden/LocalEGA/issues/314
+
+
 # Sprint 31
 July 5th 09:00
 
