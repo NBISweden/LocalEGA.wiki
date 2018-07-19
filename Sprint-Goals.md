@@ -1,3 +1,22 @@
+# Sprint 33
+August 9th 10:30 CET
+
+* Make Local EGA containers work in Docker Swarm and deploy to test environment in Norway 
+* Kubernetes deployment 
+  - Work together with CSC's cloud team with open questions related to production environment
+  - Finnish testing in Rahti (use separate images) 
+* Data API 
+  - Create OpenAPI specification about Key service interface
+  - Kubernetes deployment in EBI 
+  - Finnish database schema planning
+  - Integrate new Key service to Local EGA ingestion
+  - Make it possible to disable Netflix OSS
+  - Debugging more human
+* GitHub  
+  - Travis integration for all repos to Local EGA (NBIS) Slack 
+* Create a picture how REMS is connected to Local EGA 
+    
+
 # Sprint 32
 July 19th 09:00
 
