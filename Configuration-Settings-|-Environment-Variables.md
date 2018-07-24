@@ -87,6 +87,7 @@ interval = 20
 | `QUALITY_CONTROL_KEYSERVER_ENDPOINT` | `https://ega_keys:9000/retrieve/%s/private`|                              |
 | `QUALITY_CONTROL_VERIFY_CERTIFICATE` | `False`                                    |                              | 
 | `LEGA_PASSWORD`                      |                                            | used by Keyserver and verify |
+| `KEYS_PASSWORD`                      |                                            | used by Keyserver            | 
 | `DB_INSTANCE`                        | `ega-db`                                   | used by Postgres and Inbox   |
 | `MQ_INSTANCE`                        | `ega-mq`                                   | used by Worker and Vault     |
 | `KEYSERVER_INSTANCE`                 | `ega-keys`                                 | used by Worker               |
