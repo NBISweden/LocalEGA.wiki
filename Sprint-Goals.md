@@ -1,5 +1,5 @@
 # Sprint 34
-August 23/24
+August 24 10:30 CET
 
 * Deployment
   - Move deployments to separate repositories (including Terraform)
