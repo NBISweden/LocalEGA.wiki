@@ -1,3 +1,17 @@
+# Sprint 34
+August 23/24
+
+* Deployment
+  - Move deployments to separate repositories (including Terraform)
+  - Continue Openshift deployment planning and test deployment in production-like environment (especially verify network configuration)
+  - Get Jocke up to speed 
+* REMS
+  - Implement the plan how to use REMS for authorising the data use
+* Data API
+  - Continue with Data API deployment in EBI
+  - Integrate ELK stack for Data API 
+  - Integrate Data API to ingestion and make sure that it works with Crypt4GH (replicate what we had in the demo)
+
 # Sprint 33
 August 9th 10:30 CET
 
