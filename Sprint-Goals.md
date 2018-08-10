@@ -6,7 +6,7 @@ August 24 10:30 CET
      - https://github.com/NBISweden/LocalEGA/pull/335
      - https://github.com/NBISweden/LocalEGA/pull/336
      - https://github.com/NBISweden/LocalEGA/pull/337
-  - Continue Openshift deployment planning and test deployment in production-like environment (especially verify network configuration)
+  - Continue OpenShift deployment planning and test deployment in production-like environment (especially verify network configuration)
   - Get Jocke up to speed 
 * REMS
   - Implement the plan how to use REMS for authorising the data use
