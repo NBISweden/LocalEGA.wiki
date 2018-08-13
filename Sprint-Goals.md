@@ -7,13 +7,16 @@ August 24 10:30 CET
      - https://github.com/NBISweden/LocalEGA/pull/336
      - https://github.com/NBISweden/LocalEGA/pull/337
   - Continue OpenShift deployment planning and test deployment in production-like environment (especially verify network configuration)
+    - https://github.com/NBISweden/LocalEGA/issues/314
   - Get Jocke up to speed 
 * REMS
   - Implement the plan how to use REMS for authorising the data use
+    - https://github.com/NBISweden/LocalEGA/issues/311
 * Data API
   - Continue with Data API deployment in EBI
   - Integrate ELK stack for Data API 
   - Integrate Data API to ingestion and make sure that it works with Crypt4GH (replicate what we had in the demo)
+    - https://github.com/NBISweden/LocalEGA/issues/288
 
 # Sprint 33
 August 9th 10:30 CET
