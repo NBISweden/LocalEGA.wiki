@@ -14,7 +14,8 @@ August 24 10:30 CET
     - https://github.com/NBISweden/LocalEGA/issues/311
 * Data API
   - Continue with Data API deployment in EBI
-  - Integrate ELK stack for Data API 
+  - Integrate ELK stack for Data API
+    - https://github.com/EGA-archive/ega-data-api/issues/22
   - Integrate Data API to ingestion and make sure that it works with Crypt4GH (replicate what we had in the demo)
     - https://github.com/NBISweden/LocalEGA/issues/288
 
