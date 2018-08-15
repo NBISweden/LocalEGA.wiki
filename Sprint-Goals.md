@@ -17,6 +17,8 @@ August 24 10:30 CET
   - Integrate ELK stack for Data API
     - https://github.com/EGA-archive/ega-data-api/issues/22
   - Integrate Data API to ingestion and make sure that it works with Crypt4GH (replicate what we had in the demo)
+    - https://github.com/EGA-archive/ega-data-api/issues/1 (EPIC with related issues)
+    - https://github.com/EGA-archive/ega-data-api/issues/26
     - https://github.com/NBISweden/LocalEGA/issues/288
 
 # Sprint 33
