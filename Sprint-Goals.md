@@ -1,3 +1,19 @@
+# Sprint 35
+September 6 10:30 CET
+
+* Deployment:
+  - Helm charts for LocalEGA deployment on the LocalEGA-deploy-k8s repository
+  - Draw a scheme about the Deployment at NBIS 
+     - add Information to the LocalEGA Deployment Document about NBIS Plans
+  - Integrate Data out to current deployment swarm and kubernetes/openshift
+
+* Data API
+  - Continue with Data API deployment in EBI
+  - Integrate Data API with LocalEGA
+    - https://github.com/NBISweden/LocalEGA/issues/288
+  - Start Documentation on the Data API part
+
+
 # Sprint 34
 August 24 10:30 CET
 
