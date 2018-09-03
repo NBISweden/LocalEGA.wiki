@@ -1,5 +1,6 @@
 # Sprint 35
 September 6, 10:30 CEST - https://cscfi.zoom.us/j/335469331
+
 [Slides](https://docs.google.com/presentation/d/1ZAvQjs-_XSxFUrQc1Bb2Zm67wFWCMcUyjfTtDyZCKfw/edit#slide=id.gc6f80d1ff_0_0)
 
 * Deployment:
