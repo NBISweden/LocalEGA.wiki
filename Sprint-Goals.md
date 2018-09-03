@@ -14,6 +14,7 @@ September 6 10:30 CET
     - https://github.com/NBISweden/LocalEGA/issues/288
   - Start Documentation on the Data API part
 
+[Slides](https://docs.google.com/presentation/d/1ZAvQjs-_XSxFUrQc1Bb2Zm67wFWCMcUyjfTtDyZCKfw/edit#slide=id.gc6f80d1ff_0_0)
 
 # Sprint 34
 August 24 10:30 CET
