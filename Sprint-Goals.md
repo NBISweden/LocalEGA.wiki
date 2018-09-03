@@ -5,7 +5,7 @@ September 6 10:30 CET
   - Helm charts for LocalEGA deployment on the LocalEGA-deploy-k8s repository
   - Automated deployment of Data In in SE environment
   - Draw a scheme about the Deployment at NBIS 
-     - add Information to the LocalEGA Deployment Document about NBIS Plans
+     - add Information to the LocalEGA _Deployment Document_ about NBIS Plans
   - Integrate Data out to current deployment swarm and kubernetes/openshift
 
 * Data API
