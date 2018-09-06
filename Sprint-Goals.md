@@ -1,3 +1,25 @@
+# Sprint 36
+September 20, 10:30 CEST
+
+* Deployment:
+  - Helm charts for LocalEGA deployment on the LocalEGA-deploy-k8s repository
+  - Draw a scheme about the Deployment at NBIS
+  - Martin up to speed
+
+* Data in:
+  - stable IDs
+  - Update LocalEGA database schema, synchronize with Anand and Alexander
+  - Use only one database
+
+* Data out:
+  - Continue with Data API deployment in EBI
+  - Integrate Data API with LocalEGA
+    - https://github.com/NBISweden/LocalEGA/issues/288
+  - Documentation on the Data API part
+
+* Start stitching a general docker-compose for LocalEGA (Data-In and Data-out)
+
+
 # Sprint 35
 September 6, 10:30 CEST - https://cscfi.zoom.us/j/335469331
 
