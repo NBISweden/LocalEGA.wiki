@@ -3,21 +3,34 @@ September 20, 10:30 CEST
 
 * Deployment:
   - Helm charts for LocalEGA deployment on the LocalEGA-deploy-k8s repository
+     -  https://github.com/NBISweden/LocalEGA-deploy-k8s/issues/2 - for generating configuration
+     -  https://github.com/NBISweden/LocalEGA-deploy-k8s/issues/1 - for creating helm charts
   - Draw a scheme about the Deployment at NBIS
+     - https://github.com/NBISweden/LocalEGA/issues/314 - we are using this document: https://docs.google.com/document/d/1sjN5oS58juAbWKwN7nce8ej0sP4SXpuC_ob-q-7lDEc/edit
   - Martin up to speed
 
 * Data in:
   - stable IDs
+     - https://github.com/nbisweden/localega/issues/260
   - Update LocalEGA database schema, synchronize with Anand and Alexander
+     - https://github.com/NBISweden/LocalEGA/issues/342
   - Use only one database
+     - https://github.com/EGA-archive/ega-data-api/issues/10
+     - https://github.com/EGA-archive/ega-data-api/issues/9 - worth considering if we have time 
 
 * Data out:
   - Continue with Data API deployment in EBI
+    - https://github.com/EGA-archive/ega-data-api/issues/22
+    - https://github.com/EGA-archive/ega-data-api/issues/28
+    - https://github.com/EGA-archive/ega-data-api/issues/29
   - Integrate Data API with LocalEGA
-    - https://github.com/NBISweden/LocalEGA/issues/288
+    - https://github.com/EGA-archive/ega-data-api/issues/26
+    - https://github.com/EGA-archive/ega-data-api/pull/35 PR for https://github.com/NBISweden/LocalEGA/issues/288
   - Documentation on the Data API part
 
 * Start stitching a general docker-compose for LocalEGA (Data-In and Data-out)
+   - https://github.com/NBISweden/LocalEGA/issues/343
+   - https://github.com/NBISweden/LocalEGA/issues/340 (Adding docker-compose for the EGA-DATA-API)
 
 
 # Sprint 35
