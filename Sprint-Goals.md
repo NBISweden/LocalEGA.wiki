@@ -3,35 +3,31 @@ September 20, 10:30 CEST
 
 * Deployment:
   - Helm charts for LocalEGA deployment on the LocalEGA-deploy-k8s repository
-     -  https://github.com/NBISweden/LocalEGA-deploy-k8s/issues/2 - for generating configuration
-     -  https://github.com/NBISweden/LocalEGA-deploy-k8s/issues/1 - for creating helm charts
+     -  [Update Python script to generate just configuration on disk](https://github.com/NBISweden/LocalEGA-deploy-k8s/issues/2)
+     -  [Helm charts for LocalEGA deployment](https://github.com/NBISweden/LocalEGA-deploy-k8s/issues/1)
   - Draw a scheme about the Deployment at NBIS
-     - https://github.com/NBISweden/LocalEGA/issues/314 - we are using this document: https://docs.google.com/document/d/1sjN5oS58juAbWKwN7nce8ej0sP4SXpuC_ob-q-7lDEc/edit
+     - [Write a design document about deployment](https://github.com/NBISweden/LocalEGA/issues/314) - we are using this document: [LocalEGA Deployment Planning](https://docs.google.com/document/d/1sjN5oS58juAbWKwN7nce8ej0sP4SXpuC_ob-q-7lDEc/edit)
   - Martin up to speed
 
 * Data in:
-  - stable IDs
-     - https://github.com/nbisweden/localega/issues/260
-  - Update LocalEGA database schema, synchronize with Anand and Alexander
-     - https://github.com/NBISweden/LocalEGA/issues/342
-  - Use only one database
-     - https://github.com/EGA-archive/ega-data-api/issues/10
-     - https://github.com/EGA-archive/ega-data-api/issues/9 - worth considering if we have time 
+  - [Stable IDs](https://github.com/nbisweden/localega/issues/260)
+  - [Update the LocalEGA database schema](https://github.com/NBISweden/LocalEGA/issues/342), synchronize with EBI
+  - [Use one database for LocalEGA](https://github.com/EGA-archive/ega-data-api/issues/10)
+     - [Define FileDatabase interface with OpenAPI](https://github.com/EGA-archive/ega-data-api/issues/9) - worth considering if we have time 
 
 * Data out:
   - Continue with Data API deployment in EBI
-    - https://github.com/EGA-archive/ega-data-api/issues/22
-    - https://github.com/EGA-archive/ega-data-api/issues/28
-    - https://github.com/EGA-archive/ega-data-api/issues/29
+    - [Integrate ELK stack for Data API](https://github.com/EGA-archive/ega-data-api/issues/22)
+    - [Add Hystrix Annotation to all relevant functions](https://github.com/EGA-archive/ega-data-api/issues/28)
+    - [htsget API in DataEdge: error message when index file is missing](https://github.com/EGA-archive/ega-data-api/issues/29)
   - Integrate Data API with LocalEGA
-    - https://github.com/EGA-archive/ega-data-api/issues/26
-    - https://github.com/EGA-archive/ega-data-api/pull/35 PR for https://github.com/NBISweden/LocalEGA/issues/288
-  - Documentation on the Data API part
-    - https://github.com/EGA-archive/ega-data-api/issues/36
+    - [Refactor LocalEGA-services in a better way](https://github.com/EGA-archive/ega-data-api/issues/26)
+    - [Crypt4GH](https://github.com/EGA-archive/ega-data-api/pull/35) PR for [Update Data-Out with Crypt4GH](https://github.com/NBISweden/LocalEGA/issues/288)
+  - [Documentation on the Data API part](https://github.com/EGA-archive/ega-data-api/issues/36)
 
 * Start stitching a general docker-compose for LocalEGA (Data-In and Data-out)
-   - https://github.com/NBISweden/LocalEGA/issues/343
-   - https://github.com/NBISweden/LocalEGA/issues/340 (Adding docker-compose for the EGA-DATA-API)
+   - [Provide Data-In and Data-Out Deployment-Ready LocalEGA](https://github.com/NBISweden/LocalEGA/issues/343)
+      - [Adding docker-compose for the EGA-DATA-API](https://github.com/NBISweden/LocalEGA/issues/340)
 
 
 # Sprint 35
