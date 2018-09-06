@@ -9,13 +9,13 @@ September 20, 10:30 CEST
      - [Write a design document about deployment](https://github.com/NBISweden/LocalEGA/issues/314) - we are using this document: [LocalEGA Deployment Planning](https://docs.google.com/document/d/1sjN5oS58juAbWKwN7nce8ej0sP4SXpuC_ob-q-7lDEc/edit)
   - Martin up to speed
 
-* Data in:
+* Data Ingestion:
   - [Stable IDs](https://github.com/nbisweden/localega/issues/260)
   - [Update the LocalEGA database schema](https://github.com/NBISweden/LocalEGA/issues/342), synchronize with EBI
   - [Use one database for LocalEGA](https://github.com/EGA-archive/ega-data-api/issues/10)
      - [Define FileDatabase interface with OpenAPI](https://github.com/EGA-archive/ega-data-api/issues/9) - worth considering if we have time 
 
-* Data out:
+* Data API:
   - Continue with Data API deployment in EBI
     - [Integrate ELK stack for Data API](https://github.com/EGA-archive/ega-data-api/issues/22)
     - [Add Hystrix Annotation to all relevant functions](https://github.com/EGA-archive/ega-data-api/issues/28)
