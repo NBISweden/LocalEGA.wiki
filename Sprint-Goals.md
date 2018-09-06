@@ -26,7 +26,7 @@ September 20, 10:30 CEST
   - [Documentation on the Data API part](https://github.com/EGA-archive/ega-data-api/issues/36)
 
 * Start stitching a general docker-compose for LocalEGA (Data-In and Data-out)
-   - [Provide Data-In and Data-Out Deployment-Ready LocalEGA](https://github.com/NBISweden/LocalEGA/issues/343)
+   - [Provide Data Ingestion and Data API Deployment-Ready LocalEGA](https://github.com/NBISweden/LocalEGA/issues/343)
       - [Adding docker-compose for the EGA-DATA-API](https://github.com/NBISweden/LocalEGA/issues/340)
 
 
