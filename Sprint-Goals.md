@@ -25,7 +25,7 @@ September 20, 10:30 CEST
     - [Crypt4GH](https://github.com/EGA-archive/ega-data-api/pull/35) PR for [Update Data-Out with Crypt4GH](https://github.com/NBISweden/LocalEGA/issues/288)
   - [Documentation on the Data API part](https://github.com/EGA-archive/ega-data-api/issues/36)
 
-* Start stitching a general docker-compose for LocalEGA (Data-In and Data-out)
+* Start stitching a general docker-compose for LocalEGA (Data Ingestion and Data API)
    - [Provide Data Ingestion and Data API Deployment-Ready LocalEGA](https://github.com/NBISweden/LocalEGA/issues/343)
       - [Adding docker-compose for the EGA-DATA-API](https://github.com/NBISweden/LocalEGA/issues/340)
 
