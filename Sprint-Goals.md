@@ -2,7 +2,7 @@
 September 20, 10:30 CEST
 
 * Deployment:
-  - Helm charts for LocalEGA deployment on the LocalEGA-deploy-k8s repository
+  - Helm charts for LocalEGA deployment
      -  [Update Python script to generate just configuration on disk](https://github.com/NBISweden/LocalEGA-deploy-k8s/issues/2)
      -  [Helm charts for LocalEGA deployment](https://github.com/NBISweden/LocalEGA-deploy-k8s/issues/1)
   - Draw a scheme about the Deployment at NBIS
