@@ -10,6 +10,7 @@ September 20, 10:30 CEST
   - Martin up to speed
 
 * Data Ingestion:
+  - [Clean up comments and documentation](https://github.com/NBISweden/LocalEGA/issues/344)
   - [Stable IDs](https://github.com/nbisweden/localega/issues/260)
   - [Update the LocalEGA database schema](https://github.com/NBISweden/LocalEGA/issues/342), synchronize with EBI
   - [Use one database for LocalEGA](https://github.com/EGA-archive/ega-data-api/issues/10)
