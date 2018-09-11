@@ -17,6 +17,7 @@ September 20, 10:30 CEST
 
 * Data API:
   - Continue with Data API deployment in EBI
+    - Deployment in Production Environment
     - [Integrate ELK stack for Data API](https://github.com/EGA-archive/ega-data-api/issues/22)
     - [Add Hystrix Annotation to all relevant functions](https://github.com/EGA-archive/ega-data-api/issues/28)
     - [htsget API in DataEdge: error message when index file is missing](https://github.com/EGA-archive/ega-data-api/issues/29)
