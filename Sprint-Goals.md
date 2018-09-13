@@ -29,7 +29,6 @@ September 20, 10:30 CEST
 
 * Start stitching a general docker-compose for LocalEGA (Data Ingestion and Data API)
    - [Provide Data Ingestion and Data API Deployment-Ready LocalEGA](https://github.com/NBISweden/LocalEGA/issues/343)
-      - [Adding docker-compose for the EGA-DATA-API](https://github.com/NBISweden/LocalEGA/issues/340)
       - [Sharing microservice among EGA-DATA-API and LocalEGA](https://github.com/NBISweden/LocalEGA/issues/352)
 
 
