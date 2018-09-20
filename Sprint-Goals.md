@@ -1,3 +1,26 @@
+# Sprint 37
+October 11, 10:30 CEST
+
+* Deployment:
+  - Helm chart for LocalEGA
+  - Add Data API Helm charts
+  - Test the deployment setup that we have in testing in new OpenShift cluster(s)
+
+* Data Ingestion:
+  - Define Keyserver OpenAPI specification
+  - One Database for Data Ingestion and Data API - waiting for PR o schema
+     - includes OpenAPI for FileDatabase service
+  - correlation id and logging and follow what happens
+
+* Data API:
+  - Production Deployment at EBI
+  - Hystrix annotations to functions - demo Sprint Review
+  - OpenAPI for RES Service and Data Edge Service
+
+* Stitching:
+  - Add rest Data API of the services to docker-compose
+  - Crypt4GH can be used together with the Data Ingestion
+
 # Sprint 36
 September 20, 10:30 CEST
 
