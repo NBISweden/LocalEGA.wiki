@@ -3,18 +3,24 @@ October 11, 10:30 CEST
 
 * Deployment:
   - Helm chart for LocalEGA
+     -  [Helm charts for LocalEGA deployment](https://github.com/NBISweden/LocalEGA-deploy-k8s/issues/1)
   - Add Data API Helm charts
+     - [Make it possible to deploy both ingestion and Data API using Helm charts](https://github.com/NBISweden/LocalEGA/issues/360)
   - Test the deployment setup that we have in testing in new OpenShift cluster(s)
+    - [Test the designed deployment solution production-like test environment](https://github.com/NBISweden/LocalEGA/issues/361)
 
 * Data Ingestion:
   - Define Keyserver OpenAPI specification
+    - [Define Key service interface with OpenAPI](https://github.com/EGA-archive/ega-data-api/issues/4)
   - One Database for Data Ingestion and Data API - waiting for PR o schema
+     - [Update the LocalEGA database schema](https://github.com/NBISweden/LocalEGA/issues/342)
      - includes OpenAPI for FileDatabase service
   - correlation id and logging and follow what happens
 
 * Data API:
   - Production Deployment at EBI
   - Hystrix annotations to functions - demo Sprint Review
+    - [Add Hystrix Annotation to all relevant functions](https://github.com/EGA-archive/ega-data-api/issues/28)
   - OpenAPI for RES Service and Data Edge Service
 
 * Stitching:
