@@ -19,13 +19,16 @@ October 11, 10:30 CEST
 
 * Data API:
   - Production Deployment at EBI
+    - [Deploy Data API to production at EBI](https://github.com/EGA-archive/ega-data-api/issues/40)
   - Hystrix annotations to functions - demo Sprint Review
     - [Add Hystrix Annotation to all relevant functions](https://github.com/EGA-archive/ega-data-api/issues/28)
   - OpenAPI for RES Service and Data Edge Service
 
 * Stitching:
   - Add rest Data API of the services to docker-compose
+    - [Add docker-compose for the DATA-API](https://github.com/NBISweden/LocalEGA/issues/340)
   - Crypt4GH can be used together with the Data Ingestion
+    - [Provide Data Ingestion and Data API Deployment-Ready LocalEGA](https://github.com/NBISweden/LocalEGA/issues/343)   
 
 # Sprint 36
 September 20, 10:30 CEST
