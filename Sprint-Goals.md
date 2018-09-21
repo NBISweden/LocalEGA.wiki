@@ -26,7 +26,7 @@ October 11, 10:30 CEST
 
 * Stitching:
   - Add rest Data API of the services to docker-compose
-    - [Add docker-compose for the DATA-API](https://github.com/NBISweden/LocalEGA/issues/340)
+    - [Create aggregated Docker Compose file for Data In and Data Out](https://github.com/NBISweden/LocalEGA/issues/340)
   - Crypt4GH can be used together with the Data Ingestion
     - [Provide Data Ingestion and Data API Deployment-Ready LocalEGA](https://github.com/NBISweden/LocalEGA/issues/343)   
 
