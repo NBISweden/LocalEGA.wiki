@@ -2,7 +2,7 @@
 
 _**Note!** This is currently a work in progress. Timelines and milestones might change_
 
-_Last edited: _
+_Last edited:_
 
 * Core functionality
     * What’s missing?
