@@ -4,12 +4,12 @@ October 25, 10:30 CEST
   - Continue the Helm chart deployment work and integrate Data API Helm chars to our ones (Jocke, Fred)
   - Update the documentation (especially to match current environment variables) (Jocke, others)
   - Continue the deployment testing in production-like environment at CSC (Stefan, Juha, Teemu)
-  - Start deployment work at TSD and work on the component that enables the communication between the components at TSD (Dmytro, Amgad).
+  - Start deployment work at TSD and work on the component that enables the communication between the components at TSD (Dmytro, Amgad)
 
 * Data ingestion 
   - Design the new interface for Key service and agree the endpoints with all parties (Juha, Stefan)
   - Agree on database schema (Anand, Jordi, Fred)
-  - (If previous is done) Fix the integration tests that database schema changes caused that (Fred, Stefan)'
+  - (If previous is done) Fix the integration tests that database schema changes caused that (Fred, Stefan)
   - Continue correlation ID tracking (Johan)  
 
 * Data API
