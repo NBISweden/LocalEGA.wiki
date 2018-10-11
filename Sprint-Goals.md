@@ -4,7 +4,7 @@ October 25, 10:30 CEST
   - Continue the Helm chart deployment work and integrate Data API Helm chars to our ones (Jocke, Fred)
   - Update the documentation (especially to match current environment variables) (Jocke, others)
   - Continue the deployment testing in production-like environment at CSC (Stefan, Juha, Teemu)
-  - Start deployment work at TSD and work on the component that enables the communication between the components at TSD.
+  - Start deployment work at TSD and work on the component that enables the communication between the components at TSD (Dmytro, Amgad).
 
 * Data ingestion 
   - Design the new interface for Key service and agree the endpoints with all parties (Juha, Stefan)
@@ -15,8 +15,6 @@ October 25, 10:30 CEST
 * Data API
   - Create OpenAPI specification for RES and Data Edge service (Jordi et al.)
   - Continue production deployment at EBI (Anand)
-
-
 
 * Security
   - Start drafting security requirements for Local EGA (baseline) (Jordi)   
