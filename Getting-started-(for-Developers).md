@@ -1,4 +1,4 @@
-* Our [contributing guidelines](https://github.com/NBISweden/LocalEGA/blob/dev/CONTRIBUTING.md)
+* Our [contributing guidelines](https://github.com/NBISweden/LocalEGA/blob/dev/CONTRIBUTING.rst)
 * [The big picture ELIXIR WP9](https://docs.google.com/document/d/1-IWmWmk8PrL2_jwkK-YVTgSO8OQX_-j7ozftouHv_fg/edit#heading=h.sn00fus0micz)
 * [Local EGA Development Analysis](https://docs.google.com/document/d/1nTWaEdADEQqqfi4JyLhK-SRFsf_iXiNCiR4k6znsshQ/edit)
 * How we work: The [Zenhub agile](https://www.zenhub.com/book/github-project-management) way ( see also [#3]( https://github.com/NBISweden/LocalEGA/issues/3) ) 
