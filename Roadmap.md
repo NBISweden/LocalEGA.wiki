@@ -1,4 +1,4 @@
-# Roadmap for "Local EGA" development
+# Roadmap for "Local EGA" development in the Tryggve project
 
 _**Note!** This is currently a work in progress. Timelines and milestones might change_
 
