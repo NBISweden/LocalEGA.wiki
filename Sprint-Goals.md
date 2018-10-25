@@ -19,7 +19,8 @@ November 8th, 10:30 CEST
 * Data-out:
   - If database will be merged, integrate Data API to new db schema 
   - Finnish OpenAPI specifications for Data-Edge, RES and services 
-
+  - Explore permissions at the file level (Jordi, Fred)
+  - Explore a possibility to separate htsget part from Data-edge servie
 * Security:
   - Continue security requirements planning document (Jordi, Fred) and focus on: environment variables and Docker secrets (Fred, Stefan), network topology (Juha, Fred)
 
