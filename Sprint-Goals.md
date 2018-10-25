@@ -1,3 +1,32 @@
+# Sprint 39
+November 8th, 10:30 CEST
+
+* Development environment
+  - Design continuous integration that takes into account all of our deployment options (Juha, Dmytro) 
+
+* Deployment
+  - Integrate Data API Helm charts to Local EGA deployment (Jocke, Stefan)
+  - Update the documentation (especially to match current environment variables) (Jocke, Stefan)
+  - Share lessons learned at CSC and EBI (Stefan, Juha, Anand)
+  - Develop the proxy component RabbitMQ-http for TSD deployment (Amgad, Dmytro)
+  - Continue the deployment testing in production-like environment at CSC (Stefan, Juha, Teemu)
+
+* Data-in:
+  - Agree on database schema (Anand, Jordi, Fred)
+  - Continue correlation ID tracking (Johan, Fred)
+  - Design the new interface for Key service and agree the endpoints with all parties (Juha, Stefan)
+ 
+* Data-out:
+  - If database will be merged, integrate Data API to new db schema 
+  - Finnish OpenAPI specifications for Data-Edge, RES and services 
+
+* Security:
+  - Continue security requirements planning document (Jordi, Fred) and focus on: environment variables and Docker secrets (Fred, Stefan), network topology (Juha, Fred)
+
+* REMS integration:
+  - Record a video that show REMS integration to Data API (data authorisation and access) (Teemu, Stefan, Juha)
+
+
 # Sprint 38
 October 25, 10:30 CEST
 * Deployment 
