@@ -18,7 +18,7 @@
 
 **Production-like environment**
 
-* Kubernetes, Openshift or Docker Swarm
+* In at least one of Kubernetes, Openshift or Docker Swarm
 * [_Security set-up definition?_]
 
 ## M7 At least one sensitive data archiving instance technically ready to join the Federated EGA - 2019-05
