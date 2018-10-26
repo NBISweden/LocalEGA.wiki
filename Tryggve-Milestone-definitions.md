@@ -19,4 +19,8 @@ Demonstrating automated deployment of microservices that enables the core proces
 
 There exists a deployment that is ready to receive submission datasets, and upon messaging through the interfaces between Central EGA and the local instance, ingest uploaded datasets, and message back to Central EGA through the interfaces, to support the full data and metadata submission process of EGA.
 
+### M5 Dataset mirroring and/or access between Sensitive Data Archiving instances - 2019-10
+_What is it we want to achieve? Is there demand? NorTwinCan use-case, but that_
 
+### M6 Pilot services operational in Nordic Nodes - 2020-10
+_This should happen long before then... Change date?_
