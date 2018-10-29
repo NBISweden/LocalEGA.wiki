@@ -3,12 +3,17 @@
 Demonstrating automated deployment of microservices that enables the core processes of **submitter access and upload**, **data ingestion**, and **data access**, in at least one type of hosting environment that is to be used in any of the production instances. Also demonstrating **data upload**, **data ingestion**, and **data access** functionality of the deployment(s).
 
 **Core functionality** 
+* Storage:
+  - DB - PostgreSQL;
+  - S3 - ceph, NetApp, Minio etc. (alternative to S3 is NFS);
+
+* MQ Broker: RabbitMQ
 
 * Microservices
   - From _"LocalEGA"_
-    - MQ, Inbox, Ingest, Mapper, Verify
+    - Inbox, Ingest, Mapper, Verify
   - From _EGA Data API_
-    - DB, Key server, FileDatabase, Edge, RES
+    - Key server, FileDatabase, Edge, RES
 
 **Production-like environment**
 
