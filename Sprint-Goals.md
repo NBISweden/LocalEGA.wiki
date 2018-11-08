@@ -1,3 +1,35 @@
+# Sprint 40
+November 22, 10:30 CEST
+
+* Development environment
+  - Continue designing continuous integration that takes into account all of our deployment options (Juha, Dmytro)
+  - Plan how to move development to EGA-archive GitHub organisation (what is needed, how to merge codebases, etc) (All)
+
+* Deployment
+  - Develop the proxy component RabbitMQ-http for TSD deployment (Amgad, Dmytro)
+  - Continue the deployment testing in production-like environment at CSC (Stefan, Juha, Teemu)
+
+* Data-in
+  - Continue correlation ID tracking (Johan, Fred)
+  - Plan what is the lifetime of index files (Jordi, Fred, Oscar) 
+
+* Data-out
+  - Integrate Data API to new database schema (Anand)
+  - Separate htsget functionality from DataEdge (Fred, Oscar)
+  - Implement permissions at the file level (Fred, Oscar)
+
+* REMS integration
+  - Record the video that show the functionality
+
+* Security:
+  - Continue writing security requirements document (Jordi, Fred, Oscar) 
+  - Organise a meeting to discuss about current ideas (All)
+  - Produce first draft of security review document (Martin)  
+
+* NorTwinCan use case
+  - Start implementing the solution (Juha, Stefan, Teemu):
+    - https://github.com/EGA-archive/ega-data-api/issues/51
+
 # Sprint 39
 November 8th, 10:30 CEST
 
@@ -19,7 +51,6 @@ November 8th, 10:30 CEST
 * Data-out:
   - If database will be merged, integrate Data API to new db schema 
   - Finnish OpenAPI specifications for Data-Edge, RES and services 
-  - Explore permissions at the file level (Jordi, Fred)
   - Explore a possibility to separate htsget part from Data-edge servie
 * Security:
   - Continue security requirements planning document (Jordi, Fred) and focus on: environment variables and Docker secrets (Fred, Stefan), network topology (Juha, Fred)
