@@ -1,3 +1,6 @@
+# Sprint 41 
+December 7 (Friday), 10:30 CEST(?)
+
 # Sprint 40
 November 22, 10:30 CEST
 
