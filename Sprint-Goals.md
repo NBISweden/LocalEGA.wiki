@@ -1,5 +1,24 @@
 # Sprint 41 
-December 7 (Friday), 10:30 CEST(?)
+December 7 (Friday), 10:30 CEST
+
+* Development environment
+  - Organise a working group that takes care of merging the PR to EGA-Archive master branch (Fred, Stefan, Johan, Dmytro, Jocke - optional)
+
+* Nordic Twin Cancer Tryggve use case
+  - Organise a hackathon at CSC and implement the solution which fulfils the use case requirements (Juha, Stefan, Teemu)
+
+* Deployment
+  - Integrate RabbitMQ-http mediator to Local EGA Docker Swarm deployment (and docker-compose, disabled by default) (Dmytro, Amgad)
+  - Continue the deployment work at CSC (Stefan, Juha)
+
+* Data-out
+  - Update the performance tests (Anand)
+
+* Security
+  - Organise a meeting to discuss about the security requirements (Juha)
+
+* Index files lifecycle  
+  - Create a comprehensive list of different scenarios (Jordi, Fred, Oscar)
 
 # Sprint 40
 November 22, 10:30 CEST
