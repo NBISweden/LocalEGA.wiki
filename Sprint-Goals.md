@@ -5,17 +5,17 @@ December 7 (Friday), 10:30 CEST
   - Organise a working group that takes care of merging the PR to EGA-Archive master branch (Fred, Stefan, Johan, Dmytro, Jocke - optional)
 
 * Nordic Twin Cancer Tryggve use case
-  - Organise a hackathon at CSC and implement the solution which fulfils the use case requirements (Juha, Stefan, Teemu)
+  - Organise a hackathon at CSC and implement the solution which fulfills the use case requirements (Juha, Stefan, Teemu)
 
 * Deployment
-  - Integrate RabbitMQ-http mediator to Local EGA Docker Swarm deployment (and docker-compose, disabled by default) (Dmytro, Amgad)
+  - Integrate Mediator components to LocalEGA Docker Swarm deployment (and docker-compose, disabled by default) (Dmytro, Amgad)
   - Continue the deployment work at CSC (Stefan, Juha)
 
 * Data-out
   - Update the performance tests (Anand)
 
 * Security
-  - Organise a meeting to discuss about the security requirements (Juha)
+  - Organise a meeting to discuss the security requirements (Juha)
 
 * Index files lifecycle  
   - Create a comprehensive list of different scenarios (Jordi, Fred, Oscar)
