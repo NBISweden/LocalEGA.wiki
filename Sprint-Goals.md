@@ -8,7 +8,7 @@ December 7 (Friday), 10:30 CEST
   - Organise a hackathon at CSC and implement the solution which fulfills the use case requirements (Juha, Stefan, Teemu)
 
 * Deployment
-  - Integrate Mediator components to LocalEGA Docker Swarm deployment (and docker-compose, disabled by default) (Dmytro, Amgad)
+  - Integrate Mediator components to LocalEGA Docker Swarm deployment (Dmytro, Amgad)
   - Continue the deployment work at CSC (Stefan, Juha)
 
 * Data-out
