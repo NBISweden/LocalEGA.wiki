@@ -2,12 +2,7 @@
 
 _**Note!** This is currently a work in progress. Timelines and milestones might change_
 
-_Last edited: 2018-10-11_
-
-## before 2018-10
-
-* M3 REMS integrated for managing access permissions to datasets that are not part of the EGA
-  - Demonstrate request for dataset access in REMS, and access to archived dataset
+_Last edited: 2018-12-04_
 
 ## before 2018-11
 
@@ -23,7 +18,8 @@ _Last edited: 2018-10-11_
 
 * The integrated code bases deployed in at least one "production" environment
 
-* Support the archiving of a dataset before a local instance is part of the Federated EGA
+## Later
+* Support the archiving of a dataset before a local instance is part of the Federated EGA 
   - Minimal metadata handling support (also needed for LIMS integration)
     - validate metadata files
     - store metadata files separately
