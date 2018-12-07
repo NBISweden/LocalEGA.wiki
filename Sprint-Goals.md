@@ -1,3 +1,30 @@
+# Sprint 42
+December 20th (Thursday), 10:30 CEST
+
+* Nortwin
+   * implement the solution which fulfills the use case requirements (Juha, Stefan, Teemu, Jocke)
+
+* M4
+   * Set up deployment of EGA-DATA-API and LocalEGA together - Jocke, Stefan
+   * Do a (live) video demo at Sprint Review of the setup :crossed_fingers: 
+
+* Development environment
+  * PR splitting for ega-archive/LocalEGA (Fred)
+  * Scoping the Robustness tests extend the list at https://github.com/NBISweden/LocalEGA/wiki/Testing-LocalEGA - (optional depending on availability)
+
+* Data-out
+  * Push existing code on performance testing - continue the testing (optional depending on availability)
+
+* Index files lifecycle  
+  - Create a comprehensive list of different scenarios (Jordi, Fred, Oscar)
+
+* Deployment
+  * Address TSD deployment blocker - Implementing something for Inbox that will dump file in S3 (Amgad, Dymtro)
+
+* Security
+  * Organise a meeting to discuss the security requirements
+
+
 # Sprint 41 
 December 7 (Friday), 10:30 CEST
 
