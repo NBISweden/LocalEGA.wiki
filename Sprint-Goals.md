@@ -1,6 +1,25 @@
 # Sprint 43
 January 17th (Thursday), 10:30 CEST
 
+* Milestone 4:
+  * Ensure that the deployed provides the required functionality (Juha, Stefan, Jocke)
+
+* Data API:
+  * RES microservice doesn't support POSIX filesystem anymore (Juha, Stefan) 
+  * Create development environment for the Data API (Martin)
+  * Publish more integration tests done at EBI (Anand, Alexander)
+  * Implement unit tests for RES microservice REST controller (Anand)
+
+* Deployment:
+  * Staging environment (Amgad)
+
+* Data-in:
+  * Integrate Inbox with S3 backend (Dmytro)
+  * Merge the code updates done in CRG to the repo (Fred, Oscar) 
+  * Merge the renaming PR (Fred, Johan, Dmytro)
+  * Speed up the Travis pipeline in EGA-Archive/LocalEGA repo (Fred)
+
+
 # Sprint 42
 December 20th (Thursday), 10:30 CEST
 
