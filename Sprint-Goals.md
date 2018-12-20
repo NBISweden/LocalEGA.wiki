@@ -1,3 +1,6 @@
+# Sprint 43
+January 17th (Thursday), 10:30 CEST
+
 # Sprint 42
 December 20th (Thursday), 10:30 CEST
 
